@@ -1,0 +1,37 @@
+@READY
+
+-------------------------------------------------------------------
+GMS: address=CBCHOI-Z2-12796, cluster=RecoveryStudy, physical address=127.0.0.1:53068
+-------------------------------------------------------------------
+@OK {"pid":72404,"name":"B"}
+@OK true
+@OK true
+@OK true
+@OK true
+@OK 1.0
+@OK true
+@OK {"events":[{"tag":"AAAD6Q\u003d\u003d","at_grant":1.0,"kind":"attribute","value":119,"order":"RECEIVE"},{"tag":"AAAH0Q\u003d\u003d","at_grant":1.0,"kind":"interaction","value":126,"order":"RECEIVE"}],"state":245}
+@OK true
+@OK 2.0
+@OK true
+@OK {"events":[{"tag":"AAAD6g\u003d\u003d","at_grant":2.0,"kind":"attribute","value":2047,"order":"RECEIVE"},{"tag":"AAAH0g\u003d\u003d","at_grant":2.0,"kind":"interaction","value":2054,"order":"RECEIVE"}],"state":4346}
+@OK true
+@OK 3.0
+@OK true
+@OK {"events":[{"tag":"AAAD6w\u003d\u003d","at_grant":3.0,"kind":"attribute","value":34895,"order":"RECEIVE"},{"tag":"AAAH0w\u003d\u003d","at_grant":3.0,"kind":"interaction","value":34902,"order":"RECEIVE"}],"state":74143}
+@OK true
+@OK 4.0
+@OK true
+@OK {"events":[{"tag":"AAAD7A\u003d\u003d","at_grant":4.0,"kind":"attribute","value":593385,"order":"RECEIVE"},{"tag":"AAAH1A\u003d\u003d","at_grant":4.0,"kind":"interaction","value":593392,"order":"RECEIVE"}],"state":260917}
+@OK true
+@OK 5.0
+@OK true
+@OK {"events":[{"tag":"AAAD7Q\u003d\u003d","at_grant":5.0,"kind":"attribute","value":87755,"order":"RECEIVE"},{"tag":"AAAH1Q\u003d\u003d","at_grant":5.0,"kind":"interaction","value":87762,"order":"RECEIVE"}],"state":436434}
+@OK true
+@OK 6.0
+@OK {"events":[],"state":436434}
+@OK 6.0
+@OK {"events":[],"state":436434}
+@OK true
+@OK 8.0
+@OK {"events":[],"state":436434}

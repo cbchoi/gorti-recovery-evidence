@@ -1,0 +1,1108 @@
+{
+  "sessions": [
+    "gorti",
+    "portico"
+  ],
+  "common_sha256": {
+    "TestRti.java": "8b8e061e957ced60cc63576d9ed0221646bbe6805be10c2b554a7d7b77150491",
+    "ResumeFederate.java": "fd2d8ba5fec535f37d4e746dc5b9cb2506fceea2adc7f1f08a5f8e8564ddc593",
+    "run.py": "96d65b1c8455e6765020407323e1bb22da1dfab2a8db0baf7d8ba481687036ef",
+    "fom.xml": "20fba1be6b842876199ba73a2e715e3d1bf70cc09904ad6732ff3bdd19cba45a"
+  },
+  "java": "openjdk version \"11.0.31\" 2026-04-21\nOpenJDK Runtime Environment Temurin-11.0.31+11 (build 11.0.31+11)\nOpenJDK 64-Bit Server VM Temurin-11.0.31+11 (build 11.0.31+11, mixed mode)\n",
+  "portico_sha256": "146dc0a7916b168396c6e595c42aaed0bdc69d64c5c54e728b7cb53fdd94ea84",
+  "arms": [
+    {
+      "mode": "NMR",
+      "seed": 1516,
+      "arm": "continuous",
+      "inputs": [
+        119,
+        24,
+        96,
+        170,
+        240
+      ],
+      "gorti": {
+        "status": "pass",
+        "validated_rounds": 5,
+        "save_called": false,
+        "replacement_join_called": false,
+        "restore_called": false,
+        "last_command": [
+          "publisher",
+          "CLOSE"
+        ],
+        "last_successful_reply": [
+          "publisher",
+          "CLOSE"
+        ],
+        "error": null,
+        "report_sha256": "ef1d7ad1af8c667ec6cd491073e2f33851789830900472dd5b14c5074488e78f",
+        "commands_sha256": "3a3e850b6f76143f4a47f1dc8b03d7ff4e4cc68e2dfb3dd0ea3c1e72db792857"
+      },
+      "portico": {
+        "status": "fail",
+        "validated_rounds": 0,
+        "save_called": false,
+        "replacement_join_called": false,
+        "restore_called": false,
+        "last_command": [
+          "subscriber",
+          "READ"
+        ],
+        "last_successful_reply": [
+          "subscriber",
+          "READ"
+        ],
+        "error": "AssertionError: ('data/state', {'state': 119, 'events': []}, {'state': 245, 'events': [{'tag': 'AAADPw==', 'at_grant': 1.0, 'kind': 'attribute', 'value': 119, 'order': 'RECEIVE'}, {'tag': 'AAAHPw==', 'at_grant': 1.0, 'kind': 'interaction', 'value': 126, 'order': 'RECEIVE'}]}, [{'kind': 'attribute', 'value': 119, 'tag': 'AAAD6Q==', 'order': 'RECEIVE', 'at_grant': 1}, {'kind': 'interaction', 'value': 126, 'tag': 'AAAH0Q==', 'order': 'RECEIVE', 'at_grant': 1}], 245)",
+        "report_sha256": "42c927668f68f375aeb203f2b9f049506813b93be8e2f956e181573f08ea738c",
+        "commands_sha256": "aafc144acf1c90408174462ad82bac3c0fedcc7353b455c5f87cf3c657d21a33"
+      },
+      "complete_trajectory_equal": null,
+      "common_validated_rounds": 0,
+      "common_prefix_equal": null,
+      "first_exchange": {
+        "gorti": {
+          "state": 245,
+          "events": [
+            {
+              "value": 119,
+              "order": "RECEIVE",
+              "tag": "000003e9",
+              "at_grant": 1.0,
+              "kind": "attribute"
+            },
+            {
+              "value": 126,
+              "order": "RECEIVE",
+              "tag": "000007d1",
+              "at_grant": 1.0,
+              "kind": "interaction"
+            }
+          ]
+        },
+        "portico": {
+          "state": 245,
+          "events": [
+            {
+              "tag": "0000033f",
+              "at_grant": 1.0,
+              "kind": "attribute",
+              "value": 119,
+              "order": "RECEIVE"
+            },
+            {
+              "tag": "0000073f",
+              "at_grant": 1.0,
+              "kind": "interaction",
+              "value": 126,
+              "order": "RECEIVE"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "mode": "NMR",
+      "seed": 1516,
+      "arm": "restore",
+      "inputs": [
+        119,
+        24,
+        96,
+        170,
+        240
+      ],
+      "gorti": {
+        "status": "pass",
+        "validated_rounds": 5,
+        "save_called": true,
+        "replacement_join_called": true,
+        "restore_called": true,
+        "last_command": [
+          "publisher",
+          "CLOSE"
+        ],
+        "last_successful_reply": [
+          "publisher",
+          "CLOSE"
+        ],
+        "error": null,
+        "report_sha256": "79de090b570c7754e3c295a2a164e4d07580ca35810764136664ad26b6f9023f",
+        "commands_sha256": "31bebc8db2a035712ffbb7c7d522e3a8da865187bb0d94b2610bcd5ec97152bf"
+      },
+      "portico": {
+        "status": "fail",
+        "validated_rounds": 0,
+        "save_called": false,
+        "replacement_join_called": false,
+        "restore_called": false,
+        "last_command": [
+          "subscriber",
+          "READ"
+        ],
+        "last_successful_reply": [
+          "subscriber",
+          "READ"
+        ],
+        "error": "AssertionError: ('data/state', {'events': [], 'state': 119}, {'events': [{'tag': 'AAADPw==', 'at_grant': 1.0, 'kind': 'attribute', 'value': 119, 'order': 'RECEIVE'}, {'tag': 'AAAHPw==', 'at_grant': 1.0, 'kind': 'interaction', 'value': 126, 'order': 'RECEIVE'}], 'state': 245}, [{'kind': 'attribute', 'value': 119, 'tag': 'AAAD6Q==', 'order': 'RECEIVE', 'at_grant': 1}, {'kind': 'interaction', 'value': 126, 'tag': 'AAAH0Q==', 'order': 'RECEIVE', 'at_grant': 1}], 245)",
+        "report_sha256": "af6f303ab6c7a8e1a4763c935aeb1d7fca0db460bf1654056fc1014820a4e06e",
+        "commands_sha256": "679793baf8a61f0d6875c07bcdbe9b964d79e70545774f595b44117ffef9561b"
+      },
+      "complete_trajectory_equal": null,
+      "common_validated_rounds": 0,
+      "common_prefix_equal": null,
+      "first_exchange": {
+        "gorti": {
+          "state": 245,
+          "events": [
+            {
+              "tag": "000003e9",
+              "at_grant": 1.0,
+              "kind": "attribute",
+              "value": 119,
+              "order": "RECEIVE"
+            },
+            {
+              "tag": "000007d1",
+              "at_grant": 1.0,
+              "kind": "interaction",
+              "value": 126,
+              "order": "RECEIVE"
+            }
+          ]
+        },
+        "portico": {
+          "state": 245,
+          "events": [
+            {
+              "tag": "0000033f",
+              "at_grant": 1.0,
+              "kind": "attribute",
+              "value": 119,
+              "order": "RECEIVE"
+            },
+            {
+              "tag": "0000073f",
+              "at_grant": 1.0,
+              "kind": "interaction",
+              "value": 126,
+              "order": "RECEIVE"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "mode": "NMR",
+      "seed": 1517,
+      "arm": "continuous",
+      "inputs": [
+        204,
+        250,
+        12,
+        160,
+        452
+      ],
+      "gorti": {
+        "status": "pass",
+        "validated_rounds": 5,
+        "save_called": false,
+        "replacement_join_called": false,
+        "restore_called": false,
+        "last_command": [
+          "publisher",
+          "CLOSE"
+        ],
+        "last_successful_reply": [
+          "publisher",
+          "CLOSE"
+        ],
+        "error": null,
+        "report_sha256": "fae39d7845d22ef3a9ab43782b96dd5461fb0d47d8b44d93b2b8949dd4455e5e",
+        "commands_sha256": "f4debe4ba0c9b5bcd3680a0f3254ece0f7dfaff2ed91e008aca228d91d195f3e"
+      },
+      "portico": {
+        "status": "fail",
+        "validated_rounds": 0,
+        "save_called": false,
+        "replacement_join_called": false,
+        "restore_called": false,
+        "last_command": [
+          "subscriber",
+          "READ"
+        ],
+        "last_successful_reply": [
+          "subscriber",
+          "READ"
+        ],
+        "error": "AssertionError: ('data/state', {'state': 204, 'events': []}, {'state': 415, 'events': [{'at_grant': 1.0, 'kind': 'attribute', 'value': 204, 'order': 'RECEIVE', 'tag': 'AAADPw=='}, {'at_grant': 1.0, 'kind': 'interaction', 'value': 211, 'order': 'RECEIVE', 'tag': 'AAAHPw=='}]}, [{'kind': 'attribute', 'value': 204, 'tag': 'AAAD6Q==', 'order': 'RECEIVE', 'at_grant': 1}, {'kind': 'interaction', 'value': 211, 'tag': 'AAAH0Q==', 'order': 'RECEIVE', 'at_grant': 1}], 415)",
+        "report_sha256": "b97cd795bd40c31def2a3b4b4fe2533db31820abd9c94a3bd23d19d0e34ff12d",
+        "commands_sha256": "f35de09af82e0c84294e2645c66ac7722759069aef7710ba068052cb51760e88"
+      },
+      "complete_trajectory_equal": null,
+      "common_validated_rounds": 0,
+      "common_prefix_equal": null,
+      "first_exchange": {
+        "gorti": {
+          "state": 415,
+          "events": [
+            {
+              "order": "RECEIVE",
+              "value": 204,
+              "kind": "attribute",
+              "at_grant": 1.0,
+              "tag": "000003e9"
+            },
+            {
+              "order": "RECEIVE",
+              "value": 211,
+              "kind": "interaction",
+              "at_grant": 1.0,
+              "tag": "000007d1"
+            }
+          ]
+        },
+        "portico": {
+          "state": 415,
+          "events": [
+            {
+              "at_grant": 1.0,
+              "kind": "attribute",
+              "value": 204,
+              "order": "RECEIVE",
+              "tag": "0000033f"
+            },
+            {
+              "at_grant": 1.0,
+              "kind": "interaction",
+              "value": 211,
+              "order": "RECEIVE",
+              "tag": "0000073f"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "mode": "NMR",
+      "seed": 1517,
+      "arm": "restore",
+      "inputs": [
+        204,
+        250,
+        12,
+        160,
+        452
+      ],
+      "gorti": {
+        "status": "pass",
+        "validated_rounds": 5,
+        "save_called": true,
+        "replacement_join_called": true,
+        "restore_called": true,
+        "last_command": [
+          "publisher",
+          "CLOSE"
+        ],
+        "last_successful_reply": [
+          "publisher",
+          "CLOSE"
+        ],
+        "error": null,
+        "report_sha256": "4c94912cea2ae610797cc71e16843454ceee59b0e2d7426c95cff1bab66ea86c",
+        "commands_sha256": "f1338a39f26f97b3de98f8ca32d65050a16ac1412f871639288ba050d0302a00"
+      },
+      "portico": {
+        "status": "fail",
+        "validated_rounds": 0,
+        "save_called": false,
+        "replacement_join_called": false,
+        "restore_called": false,
+        "last_command": [
+          "subscriber",
+          "READ"
+        ],
+        "last_successful_reply": [
+          "subscriber",
+          "READ"
+        ],
+        "error": "AssertionError: ('data/state', {'events': [], 'state': 204}, {'events': [{'at_grant': 1.0, 'kind': 'attribute', 'value': 204, 'order': 'RECEIVE', 'tag': 'AAADPw=='}, {'at_grant': 1.0, 'kind': 'interaction', 'value': 211, 'order': 'RECEIVE', 'tag': 'AAAHPw=='}], 'state': 415}, [{'kind': 'attribute', 'value': 204, 'tag': 'AAAD6Q==', 'order': 'RECEIVE', 'at_grant': 1}, {'kind': 'interaction', 'value': 211, 'tag': 'AAAH0Q==', 'order': 'RECEIVE', 'at_grant': 1}], 415)",
+        "report_sha256": "1cf67bfccbc6b84619ee0f703f039aaa328e26fbff5851a8103da7f7747e20f0",
+        "commands_sha256": "e35636faa14f4f2b13daa60e423e3b4150313fa252c892427a9c18dd590fcd0b"
+      },
+      "complete_trajectory_equal": null,
+      "common_validated_rounds": 0,
+      "common_prefix_equal": null,
+      "first_exchange": {
+        "gorti": {
+          "state": 415,
+          "events": [
+            {
+              "tag": "000003e9",
+              "order": "RECEIVE",
+              "value": 204,
+              "kind": "attribute",
+              "at_grant": 1.0
+            },
+            {
+              "tag": "000007d1",
+              "order": "RECEIVE",
+              "value": 211,
+              "kind": "interaction",
+              "at_grant": 1.0
+            }
+          ]
+        },
+        "portico": {
+          "state": 415,
+          "events": [
+            {
+              "at_grant": 1.0,
+              "kind": "attribute",
+              "value": 204,
+              "order": "RECEIVE",
+              "tag": "0000033f"
+            },
+            {
+              "at_grant": 1.0,
+              "kind": "interaction",
+              "value": 211,
+              "order": "RECEIVE",
+              "tag": "0000073f"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "mode": "NMR",
+      "seed": 1518,
+      "arm": "continuous",
+      "inputs": [
+        104,
+        255,
+        378,
+        129,
+        122
+      ],
+      "gorti": {
+        "status": "pass",
+        "validated_rounds": 5,
+        "save_called": false,
+        "replacement_join_called": false,
+        "restore_called": false,
+        "last_command": [
+          "publisher",
+          "CLOSE"
+        ],
+        "last_successful_reply": [
+          "publisher",
+          "CLOSE"
+        ],
+        "error": null,
+        "report_sha256": "44944a79fdb30b855da52fdd9c1fae5fcae6cb5c640a73881fadf400edeb4eb6",
+        "commands_sha256": "0368e689114d5c9afda4196dc2961758d20a209d5450ec5b2a3c42ff0e14d1be"
+      },
+      "portico": {
+        "status": "fail",
+        "validated_rounds": 0,
+        "save_called": false,
+        "replacement_join_called": false,
+        "restore_called": false,
+        "last_command": [
+          "subscriber",
+          "READ"
+        ],
+        "last_successful_reply": [
+          "subscriber",
+          "READ"
+        ],
+        "error": "AssertionError: ('data/state', {'state': 104, 'events': []}, {'state': 215, 'events': [{'tag': 'AAADPw==', 'at_grant': 1.0, 'kind': 'attribute', 'value': 104, 'order': 'RECEIVE'}, {'tag': 'AAAHPw==', 'at_grant': 1.0, 'kind': 'interaction', 'value': 111, 'order': 'RECEIVE'}]}, [{'kind': 'attribute', 'value': 104, 'tag': 'AAAD6Q==', 'order': 'RECEIVE', 'at_grant': 1}, {'kind': 'interaction', 'value': 111, 'tag': 'AAAH0Q==', 'order': 'RECEIVE', 'at_grant': 1}], 215)",
+        "report_sha256": "64f7faf7163dc4952da8a5489b2348070fdb2e80ac25a8f521535577673a1d84",
+        "commands_sha256": "b8d86bc1f95299dc891527ca4209588c2cdcfe4b1d7b7b0fb7bffeb76bda9d75"
+      },
+      "complete_trajectory_equal": null,
+      "common_validated_rounds": 0,
+      "common_prefix_equal": null,
+      "first_exchange": {
+        "gorti": {
+          "state": 215,
+          "events": [
+            {
+              "at_grant": 1.0,
+              "tag": "000003e9",
+              "order": "RECEIVE",
+              "value": 104,
+              "kind": "attribute"
+            },
+            {
+              "at_grant": 1.0,
+              "tag": "000007d1",
+              "order": "RECEIVE",
+              "value": 111,
+              "kind": "interaction"
+            }
+          ]
+        },
+        "portico": {
+          "state": 215,
+          "events": [
+            {
+              "tag": "0000033f",
+              "at_grant": 1.0,
+              "kind": "attribute",
+              "value": 104,
+              "order": "RECEIVE"
+            },
+            {
+              "tag": "0000073f",
+              "at_grant": 1.0,
+              "kind": "interaction",
+              "value": 111,
+              "order": "RECEIVE"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "mode": "NMR",
+      "seed": 1518,
+      "arm": "restore",
+      "inputs": [
+        104,
+        255,
+        378,
+        129,
+        122
+      ],
+      "gorti": {
+        "status": "pass",
+        "validated_rounds": 5,
+        "save_called": true,
+        "replacement_join_called": true,
+        "restore_called": true,
+        "last_command": [
+          "publisher",
+          "CLOSE"
+        ],
+        "last_successful_reply": [
+          "publisher",
+          "CLOSE"
+        ],
+        "error": null,
+        "report_sha256": "0ea8e579724109ecc03a070414b61996248beb42d18575638fb8ea6a7659650f",
+        "commands_sha256": "ce349fb87acd8a9c48240569fa732360da158af92a4fd276ad6de4a80bb1576c"
+      },
+      "portico": {
+        "status": "fail",
+        "validated_rounds": 0,
+        "save_called": false,
+        "replacement_join_called": false,
+        "restore_called": false,
+        "last_command": [
+          "subscriber",
+          "READ"
+        ],
+        "last_successful_reply": [
+          "subscriber",
+          "READ"
+        ],
+        "error": "AssertionError: ('data/state', {'events': [], 'state': 104}, {'events': [{'at_grant': 1.0, 'kind': 'attribute', 'value': 104, 'order': 'RECEIVE', 'tag': 'AAADPw=='}, {'at_grant': 1.0, 'kind': 'interaction', 'value': 111, 'order': 'RECEIVE', 'tag': 'AAAHPw=='}], 'state': 215}, [{'kind': 'attribute', 'value': 104, 'tag': 'AAAD6Q==', 'order': 'RECEIVE', 'at_grant': 1}, {'kind': 'interaction', 'value': 111, 'tag': 'AAAH0Q==', 'order': 'RECEIVE', 'at_grant': 1}], 215)",
+        "report_sha256": "590d422e95997bcd75c5a6e9862d719a8ed8e4e202fcefc9b4ddb8b1a1ebd81e",
+        "commands_sha256": "a0fb335bf0e0958c3b51ac1a896c11d09368ed8800c48dc9a9202488a70ce8c4"
+      },
+      "complete_trajectory_equal": null,
+      "common_validated_rounds": 0,
+      "common_prefix_equal": null,
+      "first_exchange": {
+        "gorti": {
+          "state": 215,
+          "events": [
+            {
+              "order": "RECEIVE",
+              "value": 104,
+              "kind": "attribute",
+              "at_grant": 1.0,
+              "tag": "000003e9"
+            },
+            {
+              "order": "RECEIVE",
+              "value": 111,
+              "kind": "interaction",
+              "at_grant": 1.0,
+              "tag": "000007d1"
+            }
+          ]
+        },
+        "portico": {
+          "state": 215,
+          "events": [
+            {
+              "at_grant": 1.0,
+              "kind": "attribute",
+              "value": 104,
+              "order": "RECEIVE",
+              "tag": "0000033f"
+            },
+            {
+              "at_grant": 1.0,
+              "kind": "interaction",
+              "value": 111,
+              "order": "RECEIVE",
+              "tag": "0000073f"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "mode": "TAR",
+      "seed": 1516,
+      "arm": "continuous",
+      "inputs": [
+        119,
+        24,
+        96,
+        170,
+        240
+      ],
+      "gorti": {
+        "status": "pass",
+        "validated_rounds": 5,
+        "save_called": false,
+        "replacement_join_called": false,
+        "restore_called": false,
+        "last_command": [
+          "publisher",
+          "CLOSE"
+        ],
+        "last_successful_reply": [
+          "publisher",
+          "CLOSE"
+        ],
+        "error": null,
+        "report_sha256": "231c3920e4a77820d9dd81147d100d0598a3d1cf3f19ae88b59a074f58cc4ec9",
+        "commands_sha256": "91b312df4d93693e94e588bf12c0c8e3623d81d709c5733ff8223b15fcad5347"
+      },
+      "portico": {
+        "status": "fail",
+        "validated_rounds": 0,
+        "save_called": false,
+        "replacement_join_called": false,
+        "restore_called": false,
+        "last_command": [
+          "subscriber",
+          "READ"
+        ],
+        "last_successful_reply": [
+          "subscriber",
+          "READ"
+        ],
+        "error": "AssertionError: ('data/state', {'state': 119, 'events': []}, {'state': 245, 'events': [{'tag': 'AAADPw==', 'at_grant': 1.0, 'kind': 'attribute', 'value': 119, 'order': 'RECEIVE'}, {'tag': 'AAAHPw==', 'at_grant': 1.0, 'kind': 'interaction', 'value': 126, 'order': 'RECEIVE'}]}, [{'kind': 'attribute', 'value': 119, 'tag': 'AAAD6Q==', 'order': 'RECEIVE', 'at_grant': 1}, {'kind': 'interaction', 'value': 126, 'tag': 'AAAH0Q==', 'order': 'RECEIVE', 'at_grant': 1}], 245)",
+        "report_sha256": "b8c115ce94c427341b0411f9241803d3717c0bf7ff56994e007ae4de98033fd4",
+        "commands_sha256": "a44540c55bbc47960bb2b5e847d9052d4fffa6e20112fa2f65c9801340efc4e6"
+      },
+      "complete_trajectory_equal": null,
+      "common_validated_rounds": 0,
+      "common_prefix_equal": null,
+      "first_exchange": {
+        "gorti": {
+          "state": 245,
+          "events": [
+            {
+              "at_grant": 1.0,
+              "kind": "attribute",
+              "value": 119,
+              "order": "RECEIVE",
+              "tag": "000003e9"
+            },
+            {
+              "at_grant": 1.0,
+              "kind": "interaction",
+              "value": 126,
+              "order": "RECEIVE",
+              "tag": "000007d1"
+            }
+          ]
+        },
+        "portico": {
+          "state": 245,
+          "events": [
+            {
+              "tag": "0000033f",
+              "at_grant": 1.0,
+              "kind": "attribute",
+              "value": 119,
+              "order": "RECEIVE"
+            },
+            {
+              "tag": "0000073f",
+              "at_grant": 1.0,
+              "kind": "interaction",
+              "value": 126,
+              "order": "RECEIVE"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "mode": "TAR",
+      "seed": 1516,
+      "arm": "restore",
+      "inputs": [
+        119,
+        24,
+        96,
+        170,
+        240
+      ],
+      "gorti": {
+        "status": "pass",
+        "validated_rounds": 5,
+        "save_called": true,
+        "replacement_join_called": true,
+        "restore_called": true,
+        "last_command": [
+          "publisher",
+          "CLOSE"
+        ],
+        "last_successful_reply": [
+          "publisher",
+          "CLOSE"
+        ],
+        "error": null,
+        "report_sha256": "0d98556a14210049bca84fc2f53989f11a2b282ad712f47671e253b232e6534a",
+        "commands_sha256": "9bde337a54f55228c225ac94f63daaa3287633b47b45c11e16acd6f2f4abf62a"
+      },
+      "portico": {
+        "status": "fail",
+        "validated_rounds": 0,
+        "save_called": false,
+        "replacement_join_called": false,
+        "restore_called": false,
+        "last_command": [
+          "subscriber",
+          "READ"
+        ],
+        "last_successful_reply": [
+          "subscriber",
+          "READ"
+        ],
+        "error": "AssertionError: ('data/state', {'state': 119, 'events': []}, {'state': 245, 'events': [{'kind': 'attribute', 'value': 119, 'order': 'RECEIVE', 'tag': 'AAADPw==', 'at_grant': 1.0}, {'kind': 'interaction', 'value': 126, 'order': 'RECEIVE', 'tag': 'AAAHPw==', 'at_grant': 1.0}]}, [{'kind': 'attribute', 'value': 119, 'tag': 'AAAD6Q==', 'order': 'RECEIVE', 'at_grant': 1}, {'kind': 'interaction', 'value': 126, 'tag': 'AAAH0Q==', 'order': 'RECEIVE', 'at_grant': 1}], 245)",
+        "report_sha256": "e6c2fd2c62d498ed867edc1068b30090332d3c45a64a74869b46d270f77ce0e2",
+        "commands_sha256": "b87ec1c454674a15afd0248728ba75ed3f03f0a1413bc7653a2a81f454caef71"
+      },
+      "complete_trajectory_equal": null,
+      "common_validated_rounds": 0,
+      "common_prefix_equal": null,
+      "first_exchange": {
+        "gorti": {
+          "state": 245,
+          "events": [
+            {
+              "tag": "000003e9",
+              "at_grant": 1.0,
+              "kind": "attribute",
+              "value": 119,
+              "order": "RECEIVE"
+            },
+            {
+              "tag": "000007d1",
+              "at_grant": 1.0,
+              "kind": "interaction",
+              "value": 126,
+              "order": "RECEIVE"
+            }
+          ]
+        },
+        "portico": {
+          "state": 245,
+          "events": [
+            {
+              "kind": "attribute",
+              "value": 119,
+              "order": "RECEIVE",
+              "tag": "0000033f",
+              "at_grant": 1.0
+            },
+            {
+              "kind": "interaction",
+              "value": 126,
+              "order": "RECEIVE",
+              "tag": "0000073f",
+              "at_grant": 1.0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "mode": "TAR",
+      "seed": 1517,
+      "arm": "continuous",
+      "inputs": [
+        204,
+        250,
+        12,
+        160,
+        452
+      ],
+      "gorti": {
+        "status": "pass",
+        "validated_rounds": 5,
+        "save_called": false,
+        "replacement_join_called": false,
+        "restore_called": false,
+        "last_command": [
+          "publisher",
+          "CLOSE"
+        ],
+        "last_successful_reply": [
+          "publisher",
+          "CLOSE"
+        ],
+        "error": null,
+        "report_sha256": "beeee2f43f34db377924ad632f0b8a3692d7d0cac7c5e839f180ab0d799e9a96",
+        "commands_sha256": "4c10b3871ea830eb0b31a59e5a8987f42b8ea73efb5090b0e953ec0263c252a3"
+      },
+      "portico": {
+        "status": "fail",
+        "validated_rounds": 0,
+        "save_called": false,
+        "replacement_join_called": false,
+        "restore_called": false,
+        "last_command": [
+          "subscriber",
+          "READ"
+        ],
+        "last_successful_reply": [
+          "subscriber",
+          "READ"
+        ],
+        "error": "AssertionError: ('data/state', {'events': [], 'state': 204}, {'state': 415, 'events': [{'kind': 'attribute', 'value': 204, 'order': 'RECEIVE', 'tag': 'AAADPw==', 'at_grant': 1.0}, {'kind': 'interaction', 'value': 211, 'order': 'RECEIVE', 'tag': 'AAAHPw==', 'at_grant': 1.0}]}, [{'kind': 'attribute', 'value': 204, 'tag': 'AAAD6Q==', 'order': 'RECEIVE', 'at_grant': 1}, {'kind': 'interaction', 'value': 211, 'tag': 'AAAH0Q==', 'order': 'RECEIVE', 'at_grant': 1}], 415)",
+        "report_sha256": "ab291daacdc7fd50610b0a1c9e356125fb8c6a9eba7b704f946186a0bac0a512",
+        "commands_sha256": "466c2392dfc73dad8505d5cd43f2bf752a8e15ca3ee87556bc1d9da8a9c7fa9a"
+      },
+      "complete_trajectory_equal": null,
+      "common_validated_rounds": 0,
+      "common_prefix_equal": null,
+      "first_exchange": {
+        "gorti": {
+          "state": 415,
+          "events": [
+            {
+              "order": "RECEIVE",
+              "value": 204,
+              "kind": "attribute",
+              "at_grant": 1.0,
+              "tag": "000003e9"
+            },
+            {
+              "order": "RECEIVE",
+              "value": 211,
+              "kind": "interaction",
+              "at_grant": 1.0,
+              "tag": "000007d1"
+            }
+          ]
+        },
+        "portico": {
+          "state": 415,
+          "events": [
+            {
+              "kind": "attribute",
+              "value": 204,
+              "order": "RECEIVE",
+              "tag": "0000033f",
+              "at_grant": 1.0
+            },
+            {
+              "kind": "interaction",
+              "value": 211,
+              "order": "RECEIVE",
+              "tag": "0000073f",
+              "at_grant": 1.0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "mode": "TAR",
+      "seed": 1517,
+      "arm": "restore",
+      "inputs": [
+        204,
+        250,
+        12,
+        160,
+        452
+      ],
+      "gorti": {
+        "status": "pass",
+        "validated_rounds": 5,
+        "save_called": true,
+        "replacement_join_called": true,
+        "restore_called": true,
+        "last_command": [
+          "publisher",
+          "CLOSE"
+        ],
+        "last_successful_reply": [
+          "publisher",
+          "CLOSE"
+        ],
+        "error": null,
+        "report_sha256": "533b8e4272be152f800b7734e4ffea772db85277a2af6f5ac9279b0f34456d98",
+        "commands_sha256": "a5c508fe773998f9b902495c7d86fa9700122a322a2d7c17b3e3ebd4917da703"
+      },
+      "portico": {
+        "status": "fail",
+        "validated_rounds": 0,
+        "save_called": false,
+        "replacement_join_called": false,
+        "restore_called": false,
+        "last_command": [
+          "subscriber",
+          "READ"
+        ],
+        "last_successful_reply": [
+          "subscriber",
+          "READ"
+        ],
+        "error": "AssertionError: ('data/state', {'state': 204, 'events': []}, {'state': 415, 'events': [{'order': 'RECEIVE', 'tag': 'AAADPw==', 'at_grant': 1.0, 'kind': 'attribute', 'value': 204}, {'order': 'RECEIVE', 'tag': 'AAAHPw==', 'at_grant': 1.0, 'kind': 'interaction', 'value': 211}]}, [{'kind': 'attribute', 'value': 204, 'tag': 'AAAD6Q==', 'order': 'RECEIVE', 'at_grant': 1}, {'kind': 'interaction', 'value': 211, 'tag': 'AAAH0Q==', 'order': 'RECEIVE', 'at_grant': 1}], 415)",
+        "report_sha256": "e2200aff3329b0f475b8dd1de65ee93c6664dc9b2f3ffdcde578fb29b5399462",
+        "commands_sha256": "2daf5b3f12a3fe24acb895441cfce85cd06cf1faccc28a588bdc5c4cd9a707b7"
+      },
+      "complete_trajectory_equal": null,
+      "common_validated_rounds": 0,
+      "common_prefix_equal": null,
+      "first_exchange": {
+        "gorti": {
+          "state": 415,
+          "events": [
+            {
+              "order": "RECEIVE",
+              "value": 204,
+              "kind": "attribute",
+              "at_grant": 1.0,
+              "tag": "000003e9"
+            },
+            {
+              "order": "RECEIVE",
+              "value": 211,
+              "kind": "interaction",
+              "at_grant": 1.0,
+              "tag": "000007d1"
+            }
+          ]
+        },
+        "portico": {
+          "state": 415,
+          "events": [
+            {
+              "order": "RECEIVE",
+              "tag": "0000033f",
+              "at_grant": 1.0,
+              "kind": "attribute",
+              "value": 204
+            },
+            {
+              "order": "RECEIVE",
+              "tag": "0000073f",
+              "at_grant": 1.0,
+              "kind": "interaction",
+              "value": 211
+            }
+          ]
+        }
+      }
+    },
+    {
+      "mode": "TAR",
+      "seed": 1518,
+      "arm": "continuous",
+      "inputs": [
+        104,
+        255,
+        378,
+        129,
+        122
+      ],
+      "gorti": {
+        "status": "pass",
+        "validated_rounds": 5,
+        "save_called": false,
+        "replacement_join_called": false,
+        "restore_called": false,
+        "last_command": [
+          "publisher",
+          "CLOSE"
+        ],
+        "last_successful_reply": [
+          "publisher",
+          "CLOSE"
+        ],
+        "error": null,
+        "report_sha256": "afea87de782742b21acc39125a1cc3e4be1c418c07a84ad934ae13e6e08bc7b4",
+        "commands_sha256": "e7ac999ca8eb1f034fdcab3b6b9f3fd0cc1353f52d7781c0f7464173750c3b4a"
+      },
+      "portico": {
+        "status": "fail",
+        "validated_rounds": 0,
+        "save_called": false,
+        "replacement_join_called": false,
+        "restore_called": false,
+        "last_command": [
+          "subscriber",
+          "READ"
+        ],
+        "last_successful_reply": [
+          "subscriber",
+          "READ"
+        ],
+        "error": "AssertionError: ('data/state', {'events': [], 'state': 104}, {'events': [{'tag': 'AAADPw==', 'order': 'RECEIVE', 'value': 104, 'kind': 'attribute', 'at_grant': 1.0}, {'tag': 'AAAHPw==', 'order': 'RECEIVE', 'value': 111, 'kind': 'interaction', 'at_grant': 1.0}], 'state': 215}, [{'kind': 'attribute', 'value': 104, 'tag': 'AAAD6Q==', 'order': 'RECEIVE', 'at_grant': 1}, {'kind': 'interaction', 'value': 111, 'tag': 'AAAH0Q==', 'order': 'RECEIVE', 'at_grant': 1}], 215)",
+        "report_sha256": "d997966fc9b3fa7ba0e202aae468cf0857183c2737c45f13e3c3860da263c6e0",
+        "commands_sha256": "0126ba10d4630f2eae1fddf03aa2dd73cb0d76fba216d9d72452ca28db8c7b41"
+      },
+      "complete_trajectory_equal": null,
+      "common_validated_rounds": 0,
+      "common_prefix_equal": null,
+      "first_exchange": {
+        "gorti": {
+          "state": 215,
+          "events": [
+            {
+              "tag": "000003e9",
+              "at_grant": 1.0,
+              "kind": "attribute",
+              "value": 104,
+              "order": "RECEIVE"
+            },
+            {
+              "tag": "000007d1",
+              "at_grant": 1.0,
+              "kind": "interaction",
+              "value": 111,
+              "order": "RECEIVE"
+            }
+          ]
+        },
+        "portico": {
+          "state": 215,
+          "events": [
+            {
+              "tag": "0000033f",
+              "order": "RECEIVE",
+              "value": 104,
+              "kind": "attribute",
+              "at_grant": 1.0
+            },
+            {
+              "tag": "0000073f",
+              "order": "RECEIVE",
+              "value": 111,
+              "kind": "interaction",
+              "at_grant": 1.0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "mode": "TAR",
+      "seed": 1518,
+      "arm": "restore",
+      "inputs": [
+        104,
+        255,
+        378,
+        129,
+        122
+      ],
+      "gorti": {
+        "status": "pass",
+        "validated_rounds": 5,
+        "save_called": true,
+        "replacement_join_called": true,
+        "restore_called": true,
+        "last_command": [
+          "publisher",
+          "CLOSE"
+        ],
+        "last_successful_reply": [
+          "publisher",
+          "CLOSE"
+        ],
+        "error": null,
+        "report_sha256": "71246b01f31aa0609aafc2f7d38ea6510e4f0b42c57dcd86638d11a0abefa77c",
+        "commands_sha256": "6bc167f7c0b0da9b97f93b2202a4da7ab142a72be540cabc14c6650b1493f1e1"
+      },
+      "portico": {
+        "status": "fail",
+        "validated_rounds": 0,
+        "save_called": false,
+        "replacement_join_called": false,
+        "restore_called": false,
+        "last_command": [
+          "subscriber",
+          "READ"
+        ],
+        "last_successful_reply": [
+          "subscriber",
+          "READ"
+        ],
+        "error": "AssertionError: ('data/state', {'state': 104, 'events': []}, {'state': 215, 'events': [{'tag': 'AAADPw==', 'at_grant': 1.0, 'kind': 'attribute', 'value': 104, 'order': 'RECEIVE'}, {'tag': 'AAAHPw==', 'at_grant': 1.0, 'kind': 'interaction', 'value': 111, 'order': 'RECEIVE'}]}, [{'kind': 'attribute', 'value': 104, 'tag': 'AAAD6Q==', 'order': 'RECEIVE', 'at_grant': 1}, {'kind': 'interaction', 'value': 111, 'tag': 'AAAH0Q==', 'order': 'RECEIVE', 'at_grant': 1}], 215)",
+        "report_sha256": "db62e4b071bb87db2f80141d626ee88779958ecc8a1ce6385a77a4c7efef8ad0",
+        "commands_sha256": "64a7451c9966e39b58fdc66fa8abc8cd5e73c68109e852fb62ac22905c750efe"
+      },
+      "complete_trajectory_equal": null,
+      "common_validated_rounds": 0,
+      "common_prefix_equal": null,
+      "first_exchange": {
+        "gorti": {
+          "state": 215,
+          "events": [
+            {
+              "tag": "000003e9",
+              "at_grant": 1.0,
+              "kind": "attribute",
+              "value": 104,
+              "order": "RECEIVE"
+            },
+            {
+              "tag": "000007d1",
+              "at_grant": 1.0,
+              "kind": "interaction",
+              "value": 111,
+              "order": "RECEIVE"
+            }
+          ]
+        },
+        "portico": {
+          "state": 215,
+          "events": [
+            {
+              "tag": "0000033f",
+              "at_grant": 1.0,
+              "kind": "attribute",
+              "value": 104,
+              "order": "RECEIVE"
+            },
+            {
+              "tag": "0000073f",
+              "at_grant": 1.0,
+              "kind": "interaction",
+              "value": 111,
+              "order": "RECEIVE"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

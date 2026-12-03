@@ -1,0 +1,171 @@
+{
+  "provider": "portico",
+  "mode": "NMR",
+  "seed": 1516,
+  "arm": "continuous",
+  "inputs": [
+    119,
+    24,
+    96,
+    170,
+    240
+  ],
+  "steps": [
+    {
+      "t": 1,
+      "grants": [
+        1.0,
+        1.0
+      ],
+      "state": [
+        119,
+        245
+      ],
+      "events": [
+        {
+          "at_grant": 1.0,
+          "kind": "attribute",
+          "value": 119,
+          "order": "RECEIVE",
+          "tag": "AAAD6Q=="
+        },
+        {
+          "at_grant": 1.0,
+          "kind": "interaction",
+          "value": 126,
+          "order": "RECEIVE",
+          "tag": "AAAH0Q=="
+        }
+      ]
+    },
+    {
+      "t": 2,
+      "grants": [
+        2.0,
+        2.0
+      ],
+      "state": [
+        2047,
+        4346
+      ],
+      "events": [
+        {
+          "at_grant": 2.0,
+          "kind": "attribute",
+          "value": 2047,
+          "order": "RECEIVE",
+          "tag": "AAAD6g=="
+        },
+        {
+          "at_grant": 2.0,
+          "kind": "interaction",
+          "value": 2054,
+          "order": "RECEIVE",
+          "tag": "AAAH0g=="
+        }
+      ]
+    },
+    {
+      "t": 3,
+      "grants": [
+        3.0,
+        3.0
+      ],
+      "state": [
+        34895,
+        74143
+      ],
+      "events": [
+        {
+          "at_grant": 3.0,
+          "kind": "attribute",
+          "value": 34895,
+          "order": "RECEIVE",
+          "tag": "AAAD6w=="
+        },
+        {
+          "at_grant": 3.0,
+          "kind": "interaction",
+          "value": 34902,
+          "order": "RECEIVE",
+          "tag": "AAAH0w=="
+        }
+      ]
+    },
+    {
+      "t": 4,
+      "grants": [
+        4.0,
+        4.0
+      ],
+      "state": [
+        593385,
+        260917
+      ],
+      "events": [
+        {
+          "at_grant": 4.0,
+          "kind": "attribute",
+          "value": 593385,
+          "order": "RECEIVE",
+          "tag": "AAAD7A=="
+        },
+        {
+          "at_grant": 4.0,
+          "kind": "interaction",
+          "value": 593392,
+          "order": "RECEIVE",
+          "tag": "AAAH1A=="
+        }
+      ]
+    },
+    {
+      "t": 5,
+      "grants": [
+        5.0,
+        5.0
+      ],
+      "state": [
+        87755,
+        436434
+      ],
+      "events": [
+        {
+          "at_grant": 5.0,
+          "kind": "attribute",
+          "value": 87755,
+          "order": "RECEIVE",
+          "tag": "AAAD7Q=="
+        },
+        {
+          "at_grant": 5.0,
+          "kind": "interaction",
+          "value": 87762,
+          "order": "RECEIVE",
+          "tag": "AAAH1Q=="
+        }
+      ]
+    }
+  ],
+  "recovery": {},
+  "server_args": [],
+  "tcp_ports": {
+    "publisher": 59338,
+    "subscriber": 59339,
+    "replacement": 59340
+  },
+  "last_command": [
+    "subscriber",
+    "READ"
+  ],
+  "last_ok": [
+    "subscriber",
+    "READ"
+  ],
+  "terminal_grants": [
+    6.0,
+    6.0
+  ],
+  "status": "fail",
+  "error": "Traceback (most recent call last):\n  File \"<gorti>/verification\\cross-rti\\recovery-resume\\run.py\", line 183, in arm\n    require(events==expected and received[\"state\"]==(state[1]+143)%1000003, (\"TSO group\",received))\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<gorti>/verification\\cross-rti\\recovery-resume\\run.py\", line 75, in require\n    if not ok: raise AssertionError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('TSO group', {'state': 436434, 'events': []})\n"
+}

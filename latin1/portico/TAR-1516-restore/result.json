@@ -1,0 +1,91 @@
+{
+  "provider": "portico",
+  "mode": "TAR",
+  "seed": 1516,
+  "arm": "restore",
+  "inputs": [
+    119,
+    24,
+    96,
+    170,
+    240
+  ],
+  "steps": [
+    {
+      "t": 1,
+      "grants": [
+        1.0,
+        1.0
+      ],
+      "state": [
+        119,
+        245
+      ],
+      "events": [
+        {
+          "at_grant": 1.0,
+          "kind": "attribute",
+          "value": 119,
+          "order": "RECEIVE",
+          "tag": "AAAD6Q=="
+        },
+        {
+          "at_grant": 1.0,
+          "kind": "interaction",
+          "value": 126,
+          "order": "RECEIVE",
+          "tag": "AAAH0Q=="
+        }
+      ]
+    },
+    {
+      "t": 2,
+      "grants": [
+        2.0,
+        2.0
+      ],
+      "state": [
+        2047,
+        4346
+      ],
+      "events": [
+        {
+          "at_grant": 2.0,
+          "kind": "attribute",
+          "value": 2047,
+          "order": "RECEIVE",
+          "tag": "AAAD6g=="
+        },
+        {
+          "at_grant": 2.0,
+          "kind": "interaction",
+          "value": 2054,
+          "order": "RECEIVE",
+          "tag": "AAAH0g=="
+        }
+      ]
+    }
+  ],
+  "recovery": {
+    "saved_state": [
+      2047,
+      4346
+    ]
+  },
+  "server_args": [],
+  "tcp_ports": {
+    "publisher": 58484,
+    "subscriber": 58485,
+    "replacement": 58486
+  },
+  "last_command": [
+    "publisher",
+    "SAVE_PART"
+  ],
+  "last_ok": [
+    "publisher",
+    "SAVE"
+  ],
+  "status": "fail",
+  "error": "Traceback (most recent call last):\n  File \"<gorti>/verification\\cross-rti\\recovery-resume\\run.py\", line 160, in arm\n    a.cmd(\"SAVE\"); a.cmd(\"SAVE_PART\"); b.cmd(\"SAVE_PART\")\n                   ~~~~~^^^^^^^^^^^^^\n  File \"<gorti>/verification\\cross-rti\\recovery-resume\\run.py\", line 67, in cmd\n    if not reply.startswith(\"@OK \"): raise RuntimeError((self.label, command, reply))\n                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: ('publisher', 'SAVE_PART', '@ERROR java.io.IOException: Timed out: initiate save')\n"
+}

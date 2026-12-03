@@ -1,0 +1,15 @@
+@READY
+
+-------------------------------------------------------------------
+GMS: address=CBCHOI-Z2-28143, cluster=RecoveryStudy, physical address=127.0.0.1:63975
+-------------------------------------------------------------------
+@OK true
+@OK {"name":"A","pid":78992}
+I am coordinator - received request for me from 88e3d9b7-4768-4216-b85f-a5a8a59938b6
+@OK true
+@OK true
+@OK true
+@OK true
+@OK 1.0
+@OK 104
+@OK {"events":[],"state":104}

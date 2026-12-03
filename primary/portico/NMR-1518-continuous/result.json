@@ -1,0 +1,31 @@
+{
+  "provider": "portico",
+  "mode": "NMR",
+  "seed": 1518,
+  "arm": "continuous",
+  "inputs": [
+    104,
+    255,
+    378,
+    129,
+    122
+  ],
+  "steps": [],
+  "recovery": {},
+  "server_args": [],
+  "tcp_ports": {
+    "publisher": 59334,
+    "subscriber": 59335,
+    "replacement": 59336
+  },
+  "last_command": [
+    "subscriber",
+    "READ"
+  ],
+  "last_ok": [
+    "subscriber",
+    "READ"
+  ],
+  "status": "fail",
+  "error": "Traceback (most recent call last):\n  File \"<gorti>/verification\\cross-rti\\recovery-resume\\run.py\", line 156, in arm\n    row=step(t,v,t,state)\n  File \"<gorti>/verification\\cross-rti\\recovery-resume\\run.py\", line 151, in step\n    require((ar,br[\"state\"],observed)==({\"state\":state,\"events\":[]},sink,expected),\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n            (\"data/state\",ar,br,expected,sink))\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<gorti>/verification\\cross-rti\\recovery-resume\\run.py\", line 75, in require\n    if not ok: raise AssertionError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('data/state', {'state': 104, 'events': []}, {'state': 215, 'events': [{'tag': 'AAADPw==', 'at_grant': 1.0, 'kind': 'attribute', 'value': 104, 'order': 'RECEIVE'}, {'tag': 'AAAHPw==', 'at_grant': 1.0, 'kind': 'interaction', 'value': 111, 'order': 'RECEIVE'}]}, [{'kind': 'attribute', 'value': 104, 'tag': 'AAAD6Q==', 'order': 'RECEIVE', 'at_grant': 1}, {'kind': 'interaction', 'value': 111, 'tag': 'AAAH0Q==', 'order': 'RECEIVE', 'at_grant': 1}], 215)\n"
+}

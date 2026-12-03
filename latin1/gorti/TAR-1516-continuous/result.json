@@ -1,0 +1,197 @@
+{
+  "provider": "gorti",
+  "mode": "TAR",
+  "seed": 1516,
+  "arm": "continuous",
+  "inputs": [
+    119,
+    24,
+    96,
+    170,
+    240
+  ],
+  "steps": [
+    {
+      "t": 1,
+      "grants": [
+        1.0,
+        1.0
+      ],
+      "state": [
+        119,
+        245
+      ],
+      "events": [
+        {
+          "at_grant": 1.0,
+          "kind": "attribute",
+          "value": 119,
+          "order": "RECEIVE",
+          "tag": "AAAD6Q=="
+        },
+        {
+          "at_grant": 1.0,
+          "kind": "interaction",
+          "value": 126,
+          "order": "RECEIVE",
+          "tag": "AAAH0Q=="
+        }
+      ]
+    },
+    {
+      "t": 2,
+      "grants": [
+        2.0,
+        2.0
+      ],
+      "state": [
+        2047,
+        4346
+      ],
+      "events": [
+        {
+          "at_grant": 2.0,
+          "kind": "attribute",
+          "value": 2047,
+          "order": "RECEIVE",
+          "tag": "AAAD6g=="
+        },
+        {
+          "at_grant": 2.0,
+          "kind": "interaction",
+          "value": 2054,
+          "order": "RECEIVE",
+          "tag": "AAAH0g=="
+        }
+      ]
+    },
+    {
+      "t": 3,
+      "grants": [
+        3.0,
+        3.0
+      ],
+      "state": [
+        34895,
+        74143
+      ],
+      "events": [
+        {
+          "at_grant": 3.0,
+          "kind": "attribute",
+          "value": 34895,
+          "order": "RECEIVE",
+          "tag": "AAAD6w=="
+        },
+        {
+          "at_grant": 3.0,
+          "kind": "interaction",
+          "value": 34902,
+          "order": "RECEIVE",
+          "tag": "AAAH0w=="
+        }
+      ]
+    },
+    {
+      "t": 4,
+      "grants": [
+        4.0,
+        4.0
+      ],
+      "state": [
+        593385,
+        260917
+      ],
+      "events": [
+        {
+          "at_grant": 4.0,
+          "kind": "attribute",
+          "value": 593385,
+          "order": "RECEIVE",
+          "tag": "AAAD7A=="
+        },
+        {
+          "at_grant": 4.0,
+          "kind": "interaction",
+          "value": 593392,
+          "order": "RECEIVE",
+          "tag": "AAAH1A=="
+        }
+      ]
+    },
+    {
+      "t": 5,
+      "grants": [
+        5.0,
+        5.0
+      ],
+      "state": [
+        87755,
+        436434
+      ],
+      "events": [
+        {
+          "at_grant": 5.0,
+          "kind": "attribute",
+          "value": 87755,
+          "order": "RECEIVE",
+          "tag": "AAAD7Q=="
+        },
+        {
+          "at_grant": 5.0,
+          "kind": "interaction",
+          "value": 87762,
+          "order": "RECEIVE",
+          "tag": "AAAH1Q=="
+        }
+      ]
+    }
+  ],
+  "recovery": {},
+  "server_args": [
+    "--listen=127.0.0.1:60529",
+    "--admin-listen=",
+    "--metrics-listen=127.0.0.1:0",
+    "--log-level=error",
+    "--auto-resign-grace=1s",
+    "--save-dir=<ARM>/server-save"
+  ],
+  "last_command": [
+    "publisher",
+    "CLOSE"
+  ],
+  "last_ok": [
+    "publisher",
+    "CLOSE"
+  ],
+  "terminal_grants": [
+    6.0,
+    6.0
+  ],
+  "timed_probe": {
+    "request": 8,
+    "events": [
+      {
+        "value": 71,
+        "prior_grant": 6.0,
+        "timestamp": 7.0,
+        "tag": "AAAP5w=="
+      },
+      {
+        "value": 72,
+        "prior_grant": 6.0,
+        "timestamp": 7.0,
+        "tag": "AAAP6A=="
+      }
+    ],
+    "publisher_grant": 8.0,
+    "subscriber_grants": [
+      8.0
+    ],
+    "states": [
+      87755,
+      436577
+    ]
+  },
+  "status": "pass"
+}

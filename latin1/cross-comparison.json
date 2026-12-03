@@ -1,0 +1,380 @@
+{
+  "sessions": [
+    "gorti",
+    "portico"
+  ],
+  "common_sha256": {
+    "TestRti.java": "8b8e061e957ced60cc63576d9ed0221646bbe6805be10c2b554a7d7b77150491",
+    "ResumeFederate.java": "fd2d8ba5fec535f37d4e746dc5b9cb2506fceea2adc7f1f08a5f8e8564ddc593",
+    "run.py": "96d65b1c8455e6765020407323e1bb22da1dfab2a8db0baf7d8ba481687036ef",
+    "fom.xml": "20fba1be6b842876199ba73a2e715e3d1bf70cc09904ad6732ff3bdd19cba45a"
+  },
+  "java": "Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=ISO-8859-1\nopenjdk version \"11.0.31\" 2026-04-21\nOpenJDK Runtime Environment Temurin-11.0.31+11 (build 11.0.31+11)\nOpenJDK 64-Bit Server VM Temurin-11.0.31+11 (build 11.0.31+11, mixed mode)\n",
+  "portico_sha256": "146dc0a7916b168396c6e595c42aaed0bdc69d64c5c54e728b7cb53fdd94ea84",
+  "arms": [
+    {
+      "mode": "NMR",
+      "seed": 1516,
+      "arm": "continuous",
+      "inputs": [
+        119,
+        24,
+        96,
+        170,
+        240
+      ],
+      "gorti": {
+        "status": "pass",
+        "validated_rounds": 5,
+        "save_called": false,
+        "replacement_join_called": false,
+        "restore_called": false,
+        "last_command": [
+          "publisher",
+          "CLOSE"
+        ],
+        "last_successful_reply": [
+          "publisher",
+          "CLOSE"
+        ],
+        "error": null,
+        "report_sha256": "2d14848f26b06cb6308abda22da668bf379813c31e3214f5852d354b337e4265",
+        "commands_sha256": "1d92d31b03ec4d8c41049373eeafeafe1696c48bf92b48c6dff55509c7854732"
+      },
+      "portico": {
+        "status": "fail",
+        "validated_rounds": 5,
+        "save_called": false,
+        "replacement_join_called": false,
+        "restore_called": false,
+        "last_command": [
+          "subscriber",
+          "READ"
+        ],
+        "last_successful_reply": [
+          "subscriber",
+          "READ"
+        ],
+        "error": "AssertionError: ('TSO group', {'state': 436434, 'events': []})",
+        "report_sha256": "4d0e52f50658829201cf0cea9afbc0391a4e524e436435f90fa3d6d918bc6f0c",
+        "commands_sha256": "067e88574a86bd75cc321d53dbfd8c8407789aac759edcd0e6fb6a6d007ba36b"
+      },
+      "complete_trajectory_equal": null,
+      "common_validated_rounds": 5,
+      "common_prefix_equal": true,
+      "first_exchange": {
+        "gorti": {
+          "state": 245,
+          "events": [
+            {
+              "tag": "000003e9",
+              "at_grant": 1.0,
+              "kind": "attribute",
+              "value": 119,
+              "order": "RECEIVE"
+            },
+            {
+              "tag": "000007d1",
+              "at_grant": 1.0,
+              "kind": "interaction",
+              "value": 126,
+              "order": "RECEIVE"
+            }
+          ]
+        },
+        "portico": {
+          "state": 245,
+          "events": [
+            {
+              "at_grant": 1.0,
+              "kind": "attribute",
+              "value": 119,
+              "order": "RECEIVE",
+              "tag": "000003e9"
+            },
+            {
+              "at_grant": 1.0,
+              "kind": "interaction",
+              "value": 126,
+              "order": "RECEIVE",
+              "tag": "000007d1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "mode": "NMR",
+      "seed": 1516,
+      "arm": "restore",
+      "inputs": [
+        119,
+        24,
+        96,
+        170,
+        240
+      ],
+      "gorti": {
+        "status": "pass",
+        "validated_rounds": 5,
+        "save_called": true,
+        "replacement_join_called": true,
+        "restore_called": true,
+        "last_command": [
+          "publisher",
+          "CLOSE"
+        ],
+        "last_successful_reply": [
+          "publisher",
+          "CLOSE"
+        ],
+        "error": null,
+        "report_sha256": "8d6e484604f033e96119a9b6c6678fcf403eb87a383b0b7afa2e0044092c8397",
+        "commands_sha256": "a594e331672076fd5e51a4348f17311a45c1f276fdeb615e460948b256910b82"
+      },
+      "portico": {
+        "status": "fail",
+        "validated_rounds": 2,
+        "save_called": true,
+        "replacement_join_called": false,
+        "restore_called": false,
+        "last_command": [
+          "publisher",
+          "SAVE_PART"
+        ],
+        "last_successful_reply": [
+          "publisher",
+          "SAVE"
+        ],
+        "error": "RuntimeError: ('publisher', 'SAVE_PART', '@ERROR java.io.IOException: Timed out: initiate save')",
+        "report_sha256": "f5942d4715b4e46f7f1cb5871e9a392896aeb3c889160ccd6fd16b5a2e793c87",
+        "commands_sha256": "85cdc44ab8cc17f0ad2ca7f85a7818abb50c500082da659056171082b0b76ea1"
+      },
+      "complete_trajectory_equal": null,
+      "common_validated_rounds": 2,
+      "common_prefix_equal": true,
+      "first_exchange": {
+        "gorti": {
+          "state": 245,
+          "events": [
+            {
+              "at_grant": 1.0,
+              "kind": "attribute",
+              "value": 119,
+              "order": "RECEIVE",
+              "tag": "000003e9"
+            },
+            {
+              "at_grant": 1.0,
+              "kind": "interaction",
+              "value": 126,
+              "order": "RECEIVE",
+              "tag": "000007d1"
+            }
+          ]
+        },
+        "portico": {
+          "state": 245,
+          "events": [
+            {
+              "at_grant": 1.0,
+              "kind": "attribute",
+              "value": 119,
+              "order": "RECEIVE",
+              "tag": "000003e9"
+            },
+            {
+              "at_grant": 1.0,
+              "kind": "interaction",
+              "value": 126,
+              "order": "RECEIVE",
+              "tag": "000007d1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "mode": "TAR",
+      "seed": 1516,
+      "arm": "continuous",
+      "inputs": [
+        119,
+        24,
+        96,
+        170,
+        240
+      ],
+      "gorti": {
+        "status": "pass",
+        "validated_rounds": 5,
+        "save_called": false,
+        "replacement_join_called": false,
+        "restore_called": false,
+        "last_command": [
+          "publisher",
+          "CLOSE"
+        ],
+        "last_successful_reply": [
+          "publisher",
+          "CLOSE"
+        ],
+        "error": null,
+        "report_sha256": "37b8478e32edae7c321dea90935a827aa1c270fb30d1d02fc9fa01eb86536003",
+        "commands_sha256": "caaa9ea772f9a674347c741490828c7a08058b0da99e9b25fc47944f2da7d472"
+      },
+      "portico": {
+        "status": "fail",
+        "validated_rounds": 5,
+        "save_called": false,
+        "replacement_join_called": false,
+        "restore_called": false,
+        "last_command": [
+          "subscriber",
+          "READ"
+        ],
+        "last_successful_reply": [
+          "subscriber",
+          "READ"
+        ],
+        "error": "AssertionError: ('TSO group', {'events': [], 'state': 436434})",
+        "report_sha256": "5b6adcc88dea9811c35d67a6bc294bf1f427d7b568417d27fe9878fce3e2f727",
+        "commands_sha256": "07314858e31bd47e5395c5b09a3058b75f47db477d40dfa86af4a99acfe6bf45"
+      },
+      "complete_trajectory_equal": null,
+      "common_validated_rounds": 5,
+      "common_prefix_equal": true,
+      "first_exchange": {
+        "gorti": {
+          "state": 245,
+          "events": [
+            {
+              "at_grant": 1.0,
+              "kind": "attribute",
+              "value": 119,
+              "order": "RECEIVE",
+              "tag": "000003e9"
+            },
+            {
+              "at_grant": 1.0,
+              "kind": "interaction",
+              "value": 126,
+              "order": "RECEIVE",
+              "tag": "000007d1"
+            }
+          ]
+        },
+        "portico": {
+          "state": 245,
+          "events": [
+            {
+              "tag": "000003e9",
+              "at_grant": 1.0,
+              "kind": "attribute",
+              "value": 119,
+              "order": "RECEIVE"
+            },
+            {
+              "tag": "000007d1",
+              "at_grant": 1.0,
+              "kind": "interaction",
+              "value": 126,
+              "order": "RECEIVE"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "mode": "TAR",
+      "seed": 1516,
+      "arm": "restore",
+      "inputs": [
+        119,
+        24,
+        96,
+        170,
+        240
+      ],
+      "gorti": {
+        "status": "pass",
+        "validated_rounds": 5,
+        "save_called": true,
+        "replacement_join_called": true,
+        "restore_called": true,
+        "last_command": [
+          "publisher",
+          "CLOSE"
+        ],
+        "last_successful_reply": [
+          "publisher",
+          "CLOSE"
+        ],
+        "error": null,
+        "report_sha256": "fd689904e1b08adbb44e5d6f739a7d87d01d2b5654b6a6063ce5475bdefcd3ca",
+        "commands_sha256": "cd8b36618e41164b4104d7e5c98e9e341cb00cd842a44098fee66247d669e5ac"
+      },
+      "portico": {
+        "status": "fail",
+        "validated_rounds": 2,
+        "save_called": true,
+        "replacement_join_called": false,
+        "restore_called": false,
+        "last_command": [
+          "publisher",
+          "SAVE_PART"
+        ],
+        "last_successful_reply": [
+          "publisher",
+          "SAVE"
+        ],
+        "error": "RuntimeError: ('publisher', 'SAVE_PART', '@ERROR java.io.IOException: Timed out: initiate save')",
+        "report_sha256": "a31f80355c24164f0c1175a5548d796efe926718a13311c9daec4ce778b3c842",
+        "commands_sha256": "6cbe8cad29ab0c3fdc19af725ef0b2d8db24f9a6ca69d569c7d09e8e0cd5e3c2"
+      },
+      "complete_trajectory_equal": null,
+      "common_validated_rounds": 2,
+      "common_prefix_equal": true,
+      "first_exchange": {
+        "gorti": {
+          "state": 245,
+          "events": [
+            {
+              "tag": "000003e9",
+              "order": "RECEIVE",
+              "value": 119,
+              "kind": "attribute",
+              "at_grant": 1.0
+            },
+            {
+              "tag": "000007d1",
+              "order": "RECEIVE",
+              "value": 126,
+              "kind": "interaction",
+              "at_grant": 1.0
+            }
+          ]
+        },
+        "portico": {
+          "state": 245,
+          "events": [
+            {
+              "at_grant": 1.0,
+              "kind": "attribute",
+              "value": 119,
+              "order": "RECEIVE",
+              "tag": "000003e9"
+            },
+            {
+              "at_grant": 1.0,
+              "kind": "interaction",
+              "value": 126,
+              "order": "RECEIVE",
+              "tag": "000007d1"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

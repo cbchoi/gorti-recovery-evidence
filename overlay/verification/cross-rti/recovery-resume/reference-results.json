@@ -1,0 +1,236 @@
+{
+  "session": "recovery-paired-tso-01",
+  "scope": "gorti; one server, two Java processes; subscriber process loss; no queued data at checkpoint",
+  "environment": {
+    "java": "openjdk version \"11.0.31\" 2026-04-21\nOpenJDK Runtime Environment Temurin-11.0.31+11 (build 11.0.31+11)\nOpenJDK 64-Bit Server VM Temurin-11.0.31+11 (build 11.0.31+11, mixed mode)\n",
+    "hashes": {
+      "rtid-resume-comparison.exe": "d320bd2b6cfb756f3b2b2df81c9029e4d5a3dec7496ba77055c34f7ddec4e08c",
+      "gorti-java-client-0.1.0-SNAPSHOT.jar": "de12c47045539991845883793731a6a71115232d06085ca9891ab16a0626ae81",
+      "run.py": "a797f0ba6752ae0ebb591d4adfcaaefcaba794d584df8f9bd999adb1b9956d1f",
+      "TestRti.java": "8b8e061e957ced60cc63576d9ed0221646bbe6805be10c2b554a7d7b77150491",
+      "ResumeFederate.java": "fd2d8ba5fec535f37d4e746dc5b9cb2506fceea2adc7f1f08a5f8e8564ddc593",
+      "fom.xml": "20fba1be6b842876199ba73a2e715e3d1bf70cc09904ad6732ff3bdd19cba45a"
+    }
+  },
+  "pairs": [
+    {
+      "mode": "TAR",
+      "seed": 1516,
+      "match": true,
+      "inputs": [
+        119,
+        24,
+        96,
+        170,
+        240
+      ],
+      "saved": [
+        2047,
+        4346
+      ],
+      "discarded": [
+        44299,
+        92951
+      ],
+      "post_restore_model_states": [
+        87755,
+        436577
+      ],
+      "reference_model_states": [
+        87755,
+        436577
+      ],
+      "post_restore_data_callbacks": 8,
+      "subscriber_tso_grants": [
+        8
+      ],
+      "result_file_sha256": {
+        "uninterrupted": "b28376ad79faa16827a0a9c9446c10fbea0a8663cb953d3529d8e76dda82e79b",
+        "recovery": "55a10a4416c2b2cbe6b4fac74f3528b8ff9fcf079c9301a6385807ca2431e942"
+      }
+    },
+    {
+      "mode": "TAR",
+      "seed": 1517,
+      "match": true,
+      "inputs": [
+        204,
+        250,
+        12,
+        160,
+        452
+      ],
+      "saved": [
+        3718,
+        7858
+      ],
+      "discarded": [
+        72706,
+        153277
+      ],
+      "post_restore_model_states": [
+        273120,
+        830424
+      ],
+      "reference_model_states": [
+        273120,
+        830424
+      ],
+      "post_restore_data_callbacks": 8,
+      "subscriber_tso_grants": [
+        8
+      ],
+      "result_file_sha256": {
+        "uninterrupted": "233c350b9a1be1db85b52c754c094d063dbb4dd37a7ddf8ab7065aaf70626ed5",
+        "recovery": "a363221241342f1ec5b4e24a9ca1a671c2e712355e8ffc0772fc17c178757c8f"
+      }
+    },
+    {
+      "mode": "TAR",
+      "seed": 1518,
+      "match": true,
+      "inputs": [
+        104,
+        255,
+        378,
+        129,
+        122
+      ],
+      "saved": [
+        2023,
+        4268
+      ],
+      "discarded": [
+        43891,
+        92057
+      ],
+      "post_restore_model_states": [
+        50526,
+        357423
+      ],
+      "reference_model_states": [
+        50526,
+        357423
+      ],
+      "post_restore_data_callbacks": 8,
+      "subscriber_tso_grants": [
+        8
+      ],
+      "result_file_sha256": {
+        "uninterrupted": "681c78edbad4f28b943f65ab0c35d06ed76339b5a663dceece390e0a2abfefce",
+        "recovery": "a09e825726ab8808bfe1698f81183f9eb8b4a9130877cc6e4ac09d7ead97bb41"
+      }
+    },
+    {
+      "mode": "NMR",
+      "seed": 1516,
+      "match": true,
+      "inputs": [
+        119,
+        24,
+        96,
+        170,
+        240
+      ],
+      "saved": [
+        2047,
+        4346
+      ],
+      "discarded": [
+        44299,
+        92951
+      ],
+      "post_restore_model_states": [
+        87755,
+        436577
+      ],
+      "reference_model_states": [
+        87755,
+        436577
+      ],
+      "post_restore_data_callbacks": 8,
+      "subscriber_tso_grants": [
+        7,
+        8
+      ],
+      "result_file_sha256": {
+        "uninterrupted": "1715886ef02ff6f80ac3beee7e94bb4a9f61db9c1b8c203e1c061ec18b730800",
+        "recovery": "e627da2f0a8f46f97d2392c79042509edcca6e958a7e00666dd4440b07ead612"
+      }
+    },
+    {
+      "mode": "NMR",
+      "seed": 1517,
+      "match": true,
+      "inputs": [
+        204,
+        250,
+        12,
+        160,
+        452
+      ],
+      "saved": [
+        3718,
+        7858
+      ],
+      "discarded": [
+        72706,
+        153277
+      ],
+      "post_restore_model_states": [
+        273120,
+        830424
+      ],
+      "reference_model_states": [
+        273120,
+        830424
+      ],
+      "post_restore_data_callbacks": 8,
+      "subscriber_tso_grants": [
+        7,
+        8
+      ],
+      "result_file_sha256": {
+        "uninterrupted": "77bc95c55b5c4db57ae34f261e583ca708f6912ce4f2f6396ab8d5aba55a9397",
+        "recovery": "7a93fb1aab06d86ae09b625ddf42523b5ef076d31e9f1633f0722f6632c1d377"
+      }
+    },
+    {
+      "mode": "NMR",
+      "seed": 1518,
+      "match": true,
+      "inputs": [
+        104,
+        255,
+        378,
+        129,
+        122
+      ],
+      "saved": [
+        2023,
+        4268
+      ],
+      "discarded": [
+        43891,
+        92057
+      ],
+      "post_restore_model_states": [
+        50526,
+        357423
+      ],
+      "reference_model_states": [
+        50526,
+        357423
+      ],
+      "post_restore_data_callbacks": 8,
+      "subscriber_tso_grants": [
+        7,
+        8
+      ],
+      "result_file_sha256": {
+        "uninterrupted": "e4694ce8c054a6b5be982d95198155b596b9d9312231c3c9a1eb3b7bfcc454cd",
+        "recovery": "c470789a8468adf7a7790be7fc0499d672ef1a6c5b59f7cd67d7cb314b9b8cb3"
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+@READY
+@OK {"pid":81132,"name":"B"}
+@OK true
+@OK true
+@OK true
+@OK true
+@OK 1.0
+@OK true
+@OK {"state":245,"events":[{"tag":"AAAD6Q\u003d\u003d","at_grant":1.0,"kind":"attribute","value":119,"order":"RECEIVE"},{"tag":"AAAH0Q\u003d\u003d","at_grant":1.0,"kind":"interaction","value":126,"order":"RECEIVE"}]}
+@OK true
+@OK 2.0
+@OK true
+@OK {"state":4346,"events":[{"tag":"AAAD6g\u003d\u003d","at_grant":2.0,"kind":"attribute","value":2047,"order":"RECEIVE"},{"tag":"AAAH0g\u003d\u003d","at_grant":2.0,"kind":"interaction","value":2054,"order":"RECEIVE"}]}
+@OK true
+@OK true
+@OK true
+@OK 4.0
+@OK true
+@OK {"state":92951,"events":[{"tag":"AAAEQg\u003d\u003d","at_grant":4.0,"kind":"attribute","value":44299,"order":"RECEIVE"},{"tag":"AAAIKg\u003d\u003d","at_grant":4.0,"kind":"interaction","value":44306,"order":"RECEIVE"}]}

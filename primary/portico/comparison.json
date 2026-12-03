@@ -1,0 +1,44 @@
+[
+  {
+    "mode": "TAR",
+    "seed": 1516,
+    "baseline": "fail",
+    "recovery": "fail",
+    "match": false
+  },
+  {
+    "mode": "TAR",
+    "seed": 1517,
+    "baseline": "fail",
+    "recovery": "fail",
+    "match": false
+  },
+  {
+    "mode": "TAR",
+    "seed": 1518,
+    "baseline": "fail",
+    "recovery": "fail",
+    "match": false
+  },
+  {
+    "mode": "NMR",
+    "seed": 1516,
+    "baseline": "fail",
+    "recovery": "fail",
+    "match": false
+  },
+  {
+    "mode": "NMR",
+    "seed": 1517,
+    "baseline": "fail",
+    "recovery": "fail",
+    "match": false
+  },
+  {
+    "mode": "NMR",
+    "seed": 1518,
+    "baseline": "fail",
+    "recovery": "fail",
+    "match": false
+  }
+]

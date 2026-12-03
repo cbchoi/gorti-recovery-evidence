@@ -1,0 +1,40 @@
+{
+  "completed_arms": {
+    "primary/gorti/TAR-1516-continuous": "recovery-gorti-cross-01",
+    "primary/gorti/TAR-1516-restore": "recovery-gorti-cross-01",
+    "primary/gorti/TAR-1517-continuous": "recovery-gorti-cross-01",
+    "primary/gorti/TAR-1517-restore": "recovery-gorti-cross-01",
+    "primary/gorti/TAR-1518-continuous": "recovery-gorti-cross-01",
+    "primary/gorti/TAR-1518-restore": "recovery-gorti-cross-01",
+    "primary/gorti/NMR-1516-continuous": "recovery-gorti-cross-01",
+    "primary/gorti/NMR-1516-restore": "recovery-gorti-cross-01",
+    "primary/gorti/NMR-1517-continuous": "recovery-gorti-cross-01",
+    "primary/gorti/NMR-1517-restore": "recovery-gorti-cross-01",
+    "primary/gorti/NMR-1518-continuous": "recovery-gorti-cross-01",
+    "primary/gorti/NMR-1518-restore": "recovery-gorti-cross-01",
+    "primary/portico/TAR-1516-continuous": "recovery-portico-paired-01",
+    "primary/portico/TAR-1516-restore": "recovery-portico-paired-01",
+    "primary/portico/TAR-1517-continuous": "recovery-portico-paired-01",
+    "primary/portico/TAR-1517-restore": "recovery-portico-paired-01",
+    "primary/portico/TAR-1518-continuous": "recovery-portico-paired-01",
+    "primary/portico/TAR-1518-restore": "recovery-portico-paired-01",
+    "primary/portico/NMR-1516-continuous": "recovery-portico-cont-primary-1516",
+    "primary/portico/NMR-1516-restore": "recovery-portico-cont-primary-1516",
+    "primary/portico/NMR-1517-continuous": "recovery-portico-cont-primary-1517",
+    "primary/portico/NMR-1517-restore": "recovery-portico-cont-primary-1517",
+    "primary/portico/NMR-1518-continuous": "recovery-portico-cont-primary-1518",
+    "primary/portico/NMR-1518-restore": "recovery-portico-cont-primary-1518",
+    "latin1/gorti/TAR-1516-continuous": "recovery-gorti-latin1-01",
+    "latin1/gorti/TAR-1516-restore": "recovery-gorti-latin1-01",
+    "latin1/gorti/NMR-1516-continuous": "recovery-gorti-latin1-01",
+    "latin1/gorti/NMR-1516-restore": "recovery-gorti-latin1-01",
+    "latin1/portico/TAR-1516-continuous": "recovery-portico-latin1-01",
+    "latin1/portico/TAR-1516-restore": "recovery-portico-latin1-01",
+    "latin1/portico/NMR-1516-continuous": "recovery-portico-cont-latin1-1516",
+    "latin1/portico/NMR-1516-restore": "recovery-portico-cont-latin1-1516"
+  },
+  "unscored": [
+    "Desktop restart interrupted primary NMR-1516-continuous and latin1 NMR-1516-restore in the original directories. They have no verdict.",
+    "The initial completed latin1 NMR-1516-continuous stopped at the TSO group assertion. The completed replacement NMR pair supplies both scored arms; the duplicate control is not counted."
+  ]
+}

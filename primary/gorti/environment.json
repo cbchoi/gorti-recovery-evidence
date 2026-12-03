@@ -1,0 +1,12 @@
+{
+  "java": "openjdk version \"11.0.31\" 2026-04-21\nOpenJDK Runtime Environment Temurin-11.0.31+11 (build 11.0.31+11)\nOpenJDK 64-Bit Server VM Temurin-11.0.31+11 (build 11.0.31+11, mixed mode)\n",
+  "provider": "gorti",
+  "hashes": {
+    "rtid-resume-comparison.exe": "d320bd2b6cfb756f3b2b2df81c9029e4d5a3dec7496ba77055c34f7ddec4e08c",
+    "gorti-java-client-0.1.0-SNAPSHOT.jar": "de12c47045539991845883793731a6a71115232d06085ca9891ab16a0626ae81",
+    "run.py": "96d65b1c8455e6765020407323e1bb22da1dfab2a8db0baf7d8ba481687036ef",
+    "TestRti.java": "8b8e061e957ced60cc63576d9ed0221646bbe6805be10c2b554a7d7b77150491",
+    "ResumeFederate.java": "fd2d8ba5fec535f37d4e746dc5b9cb2506fceea2adc7f1f08a5f8e8564ddc593",
+    "fom.xml": "20fba1be6b842876199ba73a2e715e3d1bf70cc09904ad6732ff3bdd19cba45a"
+  }
+}

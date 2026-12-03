@@ -1,0 +1,13 @@
+{
+  "java": "openjdk version \"11.0.31\" 2026-04-21\nOpenJDK Runtime Environment Temurin-11.0.31+11 (build 11.0.31+11)\nOpenJDK 64-Bit Server VM Temurin-11.0.31+11 (build 11.0.31+11, mixed mode)\n",
+  "provider": "portico",
+  "hashes": {
+    "portico.jar": "146dc0a7916b168396c6e595c42aaed0bdc69d64c5c54e728b7cb53fdd94ea84",
+    "gson-2.14.0.jar": "2cbd119bf1961c28788310963dc80ba65f58cdeec1dd139c8bdb1240faa2c36f",
+    "portico-transport.xml": "5b0787522066637c9671a2eb2a764644b15ab9758d0465c67d27f89c8a9c3964",
+    "run.py": "96d65b1c8455e6765020407323e1bb22da1dfab2a8db0baf7d8ba481687036ef",
+    "TestRti.java": "8b8e061e957ced60cc63576d9ed0221646bbe6805be10c2b554a7d7b77150491",
+    "ResumeFederate.java": "fd2d8ba5fec535f37d4e746dc5b9cb2506fceea2adc7f1f08a5f8e8564ddc593",
+    "fom.xml": "20fba1be6b842876199ba73a2e715e3d1bf70cc09904ad6732ff3bdd19cba45a"
+  }
+}

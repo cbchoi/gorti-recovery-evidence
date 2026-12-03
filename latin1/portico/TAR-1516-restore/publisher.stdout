@@ -1,0 +1,21 @@
+@READY
+
+-------------------------------------------------------------------
+GMS: address=CBCHOI-Z2-46274, cluster=RecoveryStudy, physical address=127.0.0.1:58484
+-------------------------------------------------------------------
+@OK true
+@OK {"name":"A","pid":9640}
+I am coordinator - received request for me from 479e791d-f384-4c79-be4e-47a726ad1e72
+@OK true
+@OK true
+@OK true
+@OK true
+@OK 1.0
+@OK 119
+@OK {"state":119,"events":[]}
+@OK true
+@OK 2.0
+@OK 2047
+@OK {"state":2047,"events":[]}
+@OK true
+@ERROR java.io.IOException: Timed out: initiate save

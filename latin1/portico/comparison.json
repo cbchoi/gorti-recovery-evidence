@@ -1,0 +1,16 @@
+[
+  {
+    "mode": "TAR",
+    "seed": 1516,
+    "baseline": "fail",
+    "recovery": "fail",
+    "match": false
+  },
+  {
+    "mode": "NMR",
+    "seed": 1516,
+    "baseline": "fail",
+    "recovery": "fail",
+    "match": false
+  }
+]

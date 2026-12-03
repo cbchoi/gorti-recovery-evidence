@@ -1,0 +1,185 @@
+{"role": "publisher", "kind": "command", "value": "CREATE", "pid": 82636, "monotonic_ns": 167465496858300}
+{"role": "publisher", "kind": "reply", "value": "@OK true", "pid": 82636, "monotonic_ns": 167465564952300}
+{"role": "publisher", "kind": "command", "value": "JOIN", "pid": 82636, "monotonic_ns": 167465565305600}
+{"role": "publisher", "kind": "reply", "value": "@OK {\"name\":\"A\",\"pid\":82636}", "pid": 82636, "monotonic_ns": 167465755925700}
+{"role": "subscriber", "kind": "command", "value": "JOIN", "pid": 82932, "monotonic_ns": 167465756252500}
+{"role": "subscriber", "kind": "reply", "value": "@OK {\"pid\":82932,\"name\":\"B\"}", "pid": 82932, "monotonic_ns": 167465891671000}
+{"role": "publisher", "kind": "command", "value": "DECLARE", "pid": 82636, "monotonic_ns": 167465892009300}
+{"role": "publisher", "kind": "reply", "value": "@OK true", "pid": 82636, "monotonic_ns": 167465922675500}
+{"role": "subscriber", "kind": "command", "value": "DECLARE", "pid": 82932, "monotonic_ns": 167465923049600}
+{"role": "subscriber", "kind": "reply", "value": "@OK true", "pid": 82932, "monotonic_ns": 167465935632900}
+{"role": "publisher", "kind": "command", "value": "OBJECT", "pid": 82636, "monotonic_ns": 167465935929900}
+{"role": "publisher", "kind": "reply", "value": "@OK true", "pid": 82636, "monotonic_ns": 167465950604300}
+{"role": "subscriber", "kind": "command", "value": "DISCOVER", "pid": 82932, "monotonic_ns": 167465950935200}
+{"role": "subscriber", "kind": "reply", "value": "@OK true", "pid": 82932, "monotonic_ns": 167466001910500}
+{"role": "publisher", "kind": "command", "value": "REGULATE", "pid": 82636, "monotonic_ns": 167466002214800}
+{"role": "publisher", "kind": "reply", "value": "@OK true", "pid": 82636, "monotonic_ns": 167466130733000}
+{"role": "subscriber", "kind": "command", "value": "REGULATE", "pid": 82932, "monotonic_ns": 167466131091200}
+{"role": "subscriber", "kind": "reply", "value": "@OK true", "pid": 82932, "monotonic_ns": 167466150221800}
+{"role": "publisher", "kind": "command", "value": "ADV NMR 1", "pid": 82636, "monotonic_ns": 167466150534900}
+{"role": "publisher", "kind": "reply", "value": "@OK true", "pid": 82636, "monotonic_ns": 167466157678600}
+{"role": "subscriber", "kind": "command", "value": "ADV NMR 1", "pid": 82932, "monotonic_ns": 167466158001500}
+{"role": "subscriber", "kind": "reply", "value": "@OK true", "pid": 82932, "monotonic_ns": 167466162465500}
+{"role": "publisher", "kind": "command", "value": "GRANT", "pid": 82636, "monotonic_ns": 167466162739700}
+{"role": "publisher", "kind": "reply", "value": "@OK 1.0", "pid": 82636, "monotonic_ns": 167466180211000}
+{"role": "subscriber", "kind": "command", "value": "GRANT", "pid": 82932, "monotonic_ns": 167466180641400}
+{"role": "subscriber", "kind": "reply", "value": "@OK 1.0", "pid": 82932, "monotonic_ns": 167466190768100}
+{"role": "publisher", "kind": "command", "value": "SEND 119 1", "pid": 82636, "monotonic_ns": 167466191058200}
+{"role": "publisher", "kind": "reply", "value": "@OK 119", "pid": 82636, "monotonic_ns": 167466214875200}
+{"role": "subscriber", "kind": "command", "value": "RECEIVE", "pid": 82932, "monotonic_ns": 167466215211600}
+{"role": "subscriber", "kind": "reply", "value": "@OK true", "pid": 82932, "monotonic_ns": 167466225382000}
+{"role": "publisher", "kind": "command", "value": "READ", "pid": 82636, "monotonic_ns": 167466225667700}
+{"role": "publisher", "kind": "reply", "value": "@OK {\"events\":[],\"state\":119}", "pid": 82636, "monotonic_ns": 167466242538100}
+{"role": "subscriber", "kind": "command", "value": "READ", "pid": 82932, "monotonic_ns": 167466242879700}
+{"role": "subscriber", "kind": "reply", "value": "@OK {\"events\":[{\"at_grant\":1.0,\"kind\":\"attribute\",\"value\":119,\"order\":\"RECEIVE\",\"tag\":\"AAAD6Q\\u003d\\u003d\"},{\"at_grant\":1.0,\"kind\":\"interaction\",\"value\":126,\"order\":\"RECEIVE\",\"tag\":\"AAAH0Q\\u003d\\u003d\"}],\"state\":245}", "pid": 82932, "monotonic_ns": 167466257640300}
+{"role": "publisher", "kind": "command", "value": "ADV NMR 2", "pid": 82636, "monotonic_ns": 167466257990700}
+{"role": "publisher", "kind": "reply", "value": "@OK true", "pid": 82636, "monotonic_ns": 167466261466100}
+{"role": "subscriber", "kind": "command", "value": "ADV NMR 2", "pid": 82932, "monotonic_ns": 167466261781400}
+{"role": "subscriber", "kind": "reply", "value": "@OK true", "pid": 82932, "monotonic_ns": 167466264007800}
+{"role": "publisher", "kind": "command", "value": "GRANT", "pid": 82636, "monotonic_ns": 167466264290900}
+{"role": "publisher", "kind": "reply", "value": "@OK 2.0", "pid": 82636, "monotonic_ns": 167466273827200}
+{"role": "subscriber", "kind": "command", "value": "GRANT", "pid": 82932, "monotonic_ns": 167466274147000}
+{"role": "subscriber", "kind": "reply", "value": "@OK 2.0", "pid": 82932, "monotonic_ns": 167466280492800}
+{"role": "publisher", "kind": "command", "value": "SEND 24 2", "pid": 82636, "monotonic_ns": 167466280851300}
+{"role": "publisher", "kind": "reply", "value": "@OK 2047", "pid": 82636, "monotonic_ns": 167466289490300}
+{"role": "subscriber", "kind": "command", "value": "RECEIVE", "pid": 82932, "monotonic_ns": 167466289838000}
+{"role": "subscriber", "kind": "reply", "value": "@OK true", "pid": 82932, "monotonic_ns": 167466297792600}
+{"role": "publisher", "kind": "command", "value": "READ", "pid": 82636, "monotonic_ns": 167466298184900}
+{"role": "publisher", "kind": "reply", "value": "@OK {\"events\":[],\"state\":2047}", "pid": 82636, "monotonic_ns": 167466302489300}
+{"role": "subscriber", "kind": "command", "value": "READ", "pid": 82932, "monotonic_ns": 167466302792400}
+{"role": "subscriber", "kind": "reply", "value": "@OK {\"events\":[{\"at_grant\":2.0,\"kind\":\"attribute\",\"value\":2047,\"order\":\"RECEIVE\",\"tag\":\"AAAD6g\\u003d\\u003d\"},{\"at_grant\":2.0,\"kind\":\"interaction\",\"value\":2054,\"order\":\"RECEIVE\",\"tag\":\"AAAH0g\\u003d\\u003d\"}],\"state\":4346}", "pid": 82932, "monotonic_ns": 167466318289200}
+{"role": "publisher", "kind": "command", "value": "SAVE", "pid": 82636, "monotonic_ns": 167466318628200}
+{"role": "publisher", "kind": "reply", "value": "@OK true", "pid": 82636, "monotonic_ns": 167466328968200}
+{"role": "publisher", "kind": "command", "value": "SAVE_PART", "pid": 82636, "monotonic_ns": 167466329275900}
+{"role": "publisher", "kind": "reply", "value": "@OK true", "pid": 82636, "monotonic_ns": 167466380552500}
+{"role": "subscriber", "kind": "command", "value": "SAVE_PART", "pid": 82932, "monotonic_ns": 167466380889900}
+{"role": "subscriber", "kind": "reply", "value": "@OK true", "pid": 82932, "monotonic_ns": 167466437833700}
+{"role": "publisher", "kind": "command", "value": "SAVED", "pid": 82636, "monotonic_ns": 167466438232800}
+{"role": "publisher", "kind": "reply", "value": "@OK true", "pid": 82636, "monotonic_ns": 167466444928200}
+{"role": "subscriber", "kind": "command", "value": "SAVED", "pid": 82932, "monotonic_ns": 167466445226200}
+{"role": "subscriber", "kind": "reply", "value": "@OK true", "pid": 82932, "monotonic_ns": 167466449498700}
+{"role": "publisher", "kind": "command", "value": "ADV NMR 4", "pid": 82636, "monotonic_ns": 167466449811800}
+{"role": "publisher", "kind": "reply", "value": "@OK true", "pid": 82636, "monotonic_ns": 167466452940000}
+{"role": "subscriber", "kind": "command", "value": "ADV NMR 4", "pid": 82932, "monotonic_ns": 167466453394900}
+{"role": "subscriber", "kind": "reply", "value": "@OK true", "pid": 82932, "monotonic_ns": 167466455791700}
+{"role": "publisher", "kind": "command", "value": "GRANT", "pid": 82636, "monotonic_ns": 167466456091400}
+{"role": "publisher", "kind": "reply", "value": "@OK 4.0", "pid": 82636, "monotonic_ns": 167466464271300}
+{"role": "subscriber", "kind": "command", "value": "GRANT", "pid": 82932, "monotonic_ns": 167466464579000}
+{"role": "subscriber", "kind": "reply", "value": "@OK 4.0", "pid": 82932, "monotonic_ns": 167466469462900}
+{"role": "publisher", "kind": "command", "value": "SEND 9500 90", "pid": 82636, "monotonic_ns": 167466469775600}
+{"role": "publisher", "kind": "reply", "value": "@OK 44299", "pid": 82636, "monotonic_ns": 167466477070000}
+{"role": "subscriber", "kind": "command", "value": "RECEIVE", "pid": 82932, "monotonic_ns": 167466477461900}
+{"role": "subscriber", "kind": "reply", "value": "@OK true", "pid": 82932, "monotonic_ns": 167466485014100}
+{"role": "publisher", "kind": "command", "value": "READ", "pid": 82636, "monotonic_ns": 167466485316200}
+{"role": "publisher", "kind": "reply", "value": "@OK {\"events\":[],\"state\":44299}", "pid": 82636, "monotonic_ns": 167466498801100}
+{"role": "subscriber", "kind": "command", "value": "READ", "pid": 82932, "monotonic_ns": 167466499152900}
+{"role": "subscriber", "kind": "reply", "value": "@OK {\"events\":[{\"at_grant\":4.0,\"kind\":\"attribute\",\"value\":44299,\"order\":\"RECEIVE\",\"tag\":\"AAAEQg\\u003d\\u003d\"},{\"at_grant\":4.0,\"kind\":\"interaction\",\"value\":44306,\"order\":\"RECEIVE\",\"tag\":\"AAAIKg\\u003d\\u003d\"}],\"state\":92951}", "pid": 82932, "monotonic_ns": 167466515647200}
+{"role": "subscriber", "kind": "kill", "value": 1, "pid": 82932, "monotonic_ns": 167466534681800}
+{"role": "replacement", "kind": "command", "value": "JOIN", "pid": 83260, "monotonic_ns": 167467936287700}
+{"role": "replacement", "kind": "reply", "value": "@OK {\"pid\":83260,\"name\":\"B\"}", "pid": 83260, "monotonic_ns": 167468066269700}
+{"role": "publisher", "kind": "command", "value": "RESTORE", "pid": 82636, "monotonic_ns": 167468066618300}
+{"role": "publisher", "kind": "reply", "value": "@OK true", "pid": 82636, "monotonic_ns": 167468090839600}
+{"role": "publisher", "kind": "command", "value": "RESTORE_PART", "pid": 82636, "monotonic_ns": 167468091216200}
+{"role": "publisher", "kind": "reply", "value": "@OK true", "pid": 82636, "monotonic_ns": 167468140647000}
+{"role": "replacement", "kind": "command", "value": "RESTORE_PART", "pid": 83260, "monotonic_ns": 167468140985800}
+{"role": "replacement", "kind": "reply", "value": "@OK true", "pid": 83260, "monotonic_ns": 167468197244100}
+{"role": "publisher", "kind": "command", "value": "RESTORED", "pid": 82636, "monotonic_ns": 167468197541000}
+{"role": "publisher", "kind": "reply", "value": "@OK {\"time\":2.0,\"state\":2047,\"lookahead\":0.5}", "pid": 82636, "monotonic_ns": 167468229207300}
+{"role": "replacement", "kind": "command", "value": "RESTORED", "pid": 83260, "monotonic_ns": 167468229513400}
+{"role": "replacement", "kind": "reply", "value": "@OK {\"state\":4346,\"lookahead\":0.5,\"time\":2.0}", "pid": 83260, "monotonic_ns": 167468260270100}
+{"role": "publisher", "kind": "command", "value": "ADV NMR 3", "pid": 82636, "monotonic_ns": 167468260583100}
+{"role": "publisher", "kind": "reply", "value": "@OK true", "pid": 82636, "monotonic_ns": 167468263649500}
+{"role": "replacement", "kind": "command", "value": "ADV NMR 3", "pid": 83260, "monotonic_ns": 167468264037800}
+{"role": "replacement", "kind": "reply", "value": "@OK true", "pid": 83260, "monotonic_ns": 167468268312600}
+{"role": "publisher", "kind": "command", "value": "GRANT", "pid": 82636, "monotonic_ns": 167468268625300}
+{"role": "publisher", "kind": "reply", "value": "@OK 3.0", "pid": 82636, "monotonic_ns": 167468276419500}
+{"role": "replacement", "kind": "command", "value": "GRANT", "pid": 83260, "monotonic_ns": 167468276714600}
+{"role": "replacement", "kind": "reply", "value": "@OK 3.0", "pid": 83260, "monotonic_ns": 167468282872900}
+{"role": "publisher", "kind": "command", "value": "SEND 96 3", "pid": 82636, "monotonic_ns": 167468283210300}
+{"role": "publisher", "kind": "reply", "value": "@OK 34895", "pid": 82636, "monotonic_ns": 167468290821800}
+{"role": "replacement", "kind": "command", "value": "RECEIVE", "pid": 83260, "monotonic_ns": 167468291137300}
+{"role": "replacement", "kind": "reply", "value": "@OK true", "pid": 83260, "monotonic_ns": 167468302930500}
+{"role": "publisher", "kind": "command", "value": "READ", "pid": 82636, "monotonic_ns": 167468303251300}
+{"role": "publisher", "kind": "reply", "value": "@OK {\"events\":[],\"state\":34895}", "pid": 82636, "monotonic_ns": 167468309713600}
+{"role": "replacement", "kind": "command", "value": "READ", "pid": 83260, "monotonic_ns": 167468309996000}
+{"role": "replacement", "kind": "reply", "value": "@OK {\"events\":[{\"tag\":\"AAAD6w\\u003d\\u003d\",\"order\":\"RECEIVE\",\"value\":34895,\"kind\":\"attribute\",\"at_grant\":3.0},{\"tag\":\"AAAH0w\\u003d\\u003d\",\"order\":\"RECEIVE\",\"value\":34902,\"kind\":\"interaction\",\"at_grant\":3.0}],\"state\":74143}", "pid": 83260, "monotonic_ns": 167468325310500}
+{"role": "publisher", "kind": "command", "value": "ADV NMR 4", "pid": 82636, "monotonic_ns": 167468325633400}
+{"role": "publisher", "kind": "reply", "value": "@OK true", "pid": 82636, "monotonic_ns": 167468330269300}
+{"role": "replacement", "kind": "command", "value": "ADV NMR 4", "pid": 83260, "monotonic_ns": 167468330611700}
+{"role": "replacement", "kind": "reply", "value": "@OK true", "pid": 83260, "monotonic_ns": 167468333332500}
+{"role": "publisher", "kind": "command", "value": "GRANT", "pid": 82636, "monotonic_ns": 167468333609300}
+{"role": "publisher", "kind": "reply", "value": "@OK 4.0", "pid": 82636, "monotonic_ns": 167468340036700}
+{"role": "replacement", "kind": "command", "value": "GRANT", "pid": 83260, "monotonic_ns": 167468340355200}
+{"role": "replacement", "kind": "reply", "value": "@OK 4.0", "pid": 83260, "monotonic_ns": 167468345532800}
+{"role": "publisher", "kind": "command", "value": "SEND 170 4", "pid": 82636, "monotonic_ns": 167468345953400}
+{"role": "publisher", "kind": "reply", "value": "@OK 593385", "pid": 82636, "monotonic_ns": 167468354383300}
+{"role": "replacement", "kind": "command", "value": "RECEIVE", "pid": 83260, "monotonic_ns": 167468354734000}
+{"role": "replacement", "kind": "reply", "value": "@OK true", "pid": 83260, "monotonic_ns": 167468360893600}
+{"role": "publisher", "kind": "command", "value": "READ", "pid": 82636, "monotonic_ns": 167468361179800}
+{"role": "publisher", "kind": "reply", "value": "@OK {\"events\":[],\"state\":593385}", "pid": 82636, "monotonic_ns": 167468369620000}
+{"role": "replacement", "kind": "command", "value": "READ", "pid": 83260, "monotonic_ns": 167468369912300}
+{"role": "replacement", "kind": "reply", "value": "@OK {\"events\":[{\"tag\":\"AAAD7A\\u003d\\u003d\",\"order\":\"RECEIVE\",\"value\":593385,\"kind\":\"attribute\",\"at_grant\":4.0},{\"tag\":\"AAAH1A\\u003d\\u003d\",\"order\":\"RECEIVE\",\"value\":593392,\"kind\":\"interaction\",\"at_grant\":4.0}],\"state\":260917}", "pid": 83260, "monotonic_ns": 167468385178500}
+{"role": "publisher", "kind": "command", "value": "ADV NMR 5", "pid": 82636, "monotonic_ns": 167468385687500}
+{"role": "publisher", "kind": "reply", "value": "@OK true", "pid": 82636, "monotonic_ns": 167468389886200}
+{"role": "replacement", "kind": "command", "value": "ADV NMR 5", "pid": 83260, "monotonic_ns": 167468390194700}
+{"role": "replacement", "kind": "reply", "value": "@OK true", "pid": 83260, "monotonic_ns": 167468392656800}
+{"role": "publisher", "kind": "command", "value": "GRANT", "pid": 82636, "monotonic_ns": 167468392903000}
+{"role": "publisher", "kind": "reply", "value": "@OK 5.0", "pid": 82636, "monotonic_ns": 167468399240400}
+{"role": "replacement", "kind": "command", "value": "GRANT", "pid": 83260, "monotonic_ns": 167468399874400}
+{"role": "replacement", "kind": "reply", "value": "@OK 5.0", "pid": 83260, "monotonic_ns": 167468404442400}
+{"role": "publisher", "kind": "command", "value": "SEND 240 5", "pid": 82636, "monotonic_ns": 167468404721900}
+{"role": "publisher", "kind": "reply", "value": "@OK 87755", "pid": 82636, "monotonic_ns": 167468411168300}
+{"role": "replacement", "kind": "command", "value": "RECEIVE", "pid": 83260, "monotonic_ns": 167468411450300}
+{"role": "replacement", "kind": "reply", "value": "@OK true", "pid": 83260, "monotonic_ns": 167468418444300}
+{"role": "publisher", "kind": "command", "value": "READ", "pid": 82636, "monotonic_ns": 167468418722300}
+{"role": "publisher", "kind": "reply", "value": "@OK {\"events\":[],\"state\":87755}", "pid": 82636, "monotonic_ns": 167468430176300}
+{"role": "replacement", "kind": "command", "value": "READ", "pid": 83260, "monotonic_ns": 167468430517200}
+{"role": "replacement", "kind": "reply", "value": "@OK {\"events\":[{\"tag\":\"AAAD7Q\\u003d\\u003d\",\"order\":\"RECEIVE\",\"value\":87755,\"kind\":\"attribute\",\"at_grant\":5.0},{\"tag\":\"AAAH1Q\\u003d\\u003d\",\"order\":\"RECEIVE\",\"value\":87762,\"kind\":\"interaction\",\"at_grant\":5.0}],\"state\":436434}", "pid": 83260, "monotonic_ns": 167468448489300}
+{"role": "publisher", "kind": "command", "value": "ADV NMR 6", "pid": 82636, "monotonic_ns": 167468448818500}
+{"role": "publisher", "kind": "reply", "value": "@OK true", "pid": 82636, "monotonic_ns": 167468452608700}
+{"role": "replacement", "kind": "command", "value": "ADV NMR 6", "pid": 83260, "monotonic_ns": 167468452915500}
+{"role": "replacement", "kind": "reply", "value": "@OK true", "pid": 83260, "monotonic_ns": 167468454980200}
+{"role": "publisher", "kind": "command", "value": "GRANT", "pid": 82636, "monotonic_ns": 167468455245000}
+{"role": "publisher", "kind": "reply", "value": "@OK 6.0", "pid": 82636, "monotonic_ns": 167468462739800}
+{"role": "replacement", "kind": "command", "value": "GRANT", "pid": 83260, "monotonic_ns": 167468463034100}
+{"role": "replacement", "kind": "reply", "value": "@OK 6.0", "pid": 83260, "monotonic_ns": 167468467852400}
+{"role": "publisher", "kind": "command", "value": "READ", "pid": 82636, "monotonic_ns": 167468468135700}
+{"role": "publisher", "kind": "reply", "value": "@OK {\"events\":[],\"state\":87755}", "pid": 82636, "monotonic_ns": 167468475128100}
+{"role": "replacement", "kind": "command", "value": "READ", "pid": 83260, "monotonic_ns": 167468475440900}
+{"role": "replacement", "kind": "reply", "value": "@OK {\"events\":[],\"state\":436434}", "pid": 83260, "monotonic_ns": 167468490661400}
+{"role": "replacement", "kind": "command", "value": "CONSTRAIN", "pid": 83260, "monotonic_ns": 167468490971200}
+{"role": "replacement", "kind": "reply", "value": "@OK 6.0", "pid": 83260, "monotonic_ns": 167468500167000}
+{"role": "publisher", "kind": "command", "value": "TIMED 71", "pid": 82636, "monotonic_ns": 167468500439100}
+{"role": "publisher", "kind": "reply", "value": "@OK true", "pid": 82636, "monotonic_ns": 167468505889100}
+{"role": "publisher", "kind": "command", "value": "TIMED 72", "pid": 82636, "monotonic_ns": 167468506170000}
+{"role": "publisher", "kind": "reply", "value": "@OK true", "pid": 82636, "monotonic_ns": 167468509098200}
+{"role": "replacement", "kind": "command", "value": "READ", "pid": 83260, "monotonic_ns": 167468509365500}
+{"role": "replacement", "kind": "reply", "value": "@OK {\"events\":[],\"state\":436434}", "pid": 83260, "monotonic_ns": 167468520617800}
+{"role": "publisher", "kind": "command", "value": "ADV TAR 8", "pid": 82636, "monotonic_ns": 167468520917700}
+{"role": "publisher", "kind": "reply", "value": "@OK true", "pid": 82636, "monotonic_ns": 167468526634300}
+{"role": "replacement", "kind": "command", "value": "ADV NMR 8", "pid": 83260, "monotonic_ns": 167468526890200}
+{"role": "replacement", "kind": "reply", "value": "@OK true", "pid": 83260, "monotonic_ns": 167468529281700}
+{"role": "replacement", "kind": "command", "value": "GRANT", "pid": 83260, "monotonic_ns": 167468529544300}
+{"role": "replacement", "kind": "reply", "value": "@OK 7.0", "pid": 83260, "monotonic_ns": 167468540610200}
+{"role": "replacement", "kind": "command", "value": "READ", "pid": 83260, "monotonic_ns": 167468540952300}
+{"role": "replacement", "kind": "reply", "value": "@OK {\"events\":[{\"timestamp\":7.0,\"prior_grant\":6.0,\"value\":71,\"tag\":\"AAAP5w\\u003d\\u003d\"},{\"timestamp\":7.0,\"prior_grant\":6.0,\"value\":72,\"tag\":\"AAAP6A\\u003d\\u003d\"}],\"state\":436577}", "pid": 83260, "monotonic_ns": 167468550680000}
+{"role": "replacement", "kind": "command", "value": "ADV NMR 8", "pid": 83260, "monotonic_ns": 167468551023000}
+{"role": "replacement", "kind": "reply", "value": "@OK true", "pid": 83260, "monotonic_ns": 167468553102800}
+{"role": "replacement", "kind": "command", "value": "GRANT", "pid": 83260, "monotonic_ns": 167468553383400}
+{"role": "replacement", "kind": "reply", "value": "@OK 8.0", "pid": 83260, "monotonic_ns": 167468557924800}
+{"role": "publisher", "kind": "command", "value": "GRANT", "pid": 82636, "monotonic_ns": 167468558248100}
+{"role": "publisher", "kind": "reply", "value": "@OK 8.0", "pid": 82636, "monotonic_ns": 167468564505000}
+{"role": "publisher", "kind": "command", "value": "READ", "pid": 82636, "monotonic_ns": 167468564826800}
+{"role": "publisher", "kind": "reply", "value": "@OK {\"events\":[],\"state\":87755}", "pid": 82636, "monotonic_ns": 167468580445800}
+{"role": "replacement", "kind": "command", "value": "READ", "pid": 83260, "monotonic_ns": 167468580768800}
+{"role": "replacement", "kind": "reply", "value": "@OK {\"events\":[],\"state\":436577}", "pid": 83260, "monotonic_ns": 167468595860900}
+{"role": "replacement", "kind": "command", "value": "RESIGN", "pid": 83260, "monotonic_ns": 167468596175800}
+{"role": "replacement", "kind": "reply", "value": "@OK true", "pid": 83260, "monotonic_ns": 167468601434100}
+{"role": "publisher", "kind": "command", "value": "RESIGN", "pid": 82636, "monotonic_ns": 167468601751100}
+{"role": "publisher", "kind": "reply", "value": "@OK true", "pid": 82636, "monotonic_ns": 167468609183400}
+{"role": "publisher", "kind": "command", "value": "DESTROY", "pid": 82636, "monotonic_ns": 167468609524400}
+{"role": "publisher", "kind": "reply", "value": "@OK true", "pid": 82636, "monotonic_ns": 167468618244500}
+{"role": "replacement", "kind": "command", "value": "CLOSE", "pid": 83260, "monotonic_ns": 167468618569600}
+{"role": "replacement", "kind": "reply", "value": "@OK true", "pid": 83260, "monotonic_ns": 167468625179000}
+{"role": "publisher", "kind": "command", "value": "CLOSE", "pid": 82636, "monotonic_ns": 167468625748300}
+{"role": "publisher", "kind": "reply", "value": "@OK true", "pid": 82636, "monotonic_ns": 167468636782700}

@@ -1,0 +1,246 @@
+{
+  "provider": "gorti",
+  "mode": "TAR",
+  "seed": 1516,
+  "arm": "restore",
+  "inputs": [
+    119,
+    24,
+    96,
+    170,
+    240
+  ],
+  "steps": [
+    {
+      "t": 1,
+      "grants": [
+        1.0,
+        1.0
+      ],
+      "state": [
+        119,
+        245
+      ],
+      "events": [
+        {
+          "tag": "AAAD6Q==",
+          "order": "RECEIVE",
+          "value": 119,
+          "kind": "attribute",
+          "at_grant": 1.0
+        },
+        {
+          "tag": "AAAH0Q==",
+          "order": "RECEIVE",
+          "value": 126,
+          "kind": "interaction",
+          "at_grant": 1.0
+        }
+      ]
+    },
+    {
+      "t": 2,
+      "grants": [
+        2.0,
+        2.0
+      ],
+      "state": [
+        2047,
+        4346
+      ],
+      "events": [
+        {
+          "tag": "AAAD6g==",
+          "order": "RECEIVE",
+          "value": 2047,
+          "kind": "attribute",
+          "at_grant": 2.0
+        },
+        {
+          "tag": "AAAH0g==",
+          "order": "RECEIVE",
+          "value": 2054,
+          "kind": "interaction",
+          "at_grant": 2.0
+        }
+      ]
+    },
+    {
+      "t": 3,
+      "grants": [
+        3.0,
+        3.0
+      ],
+      "state": [
+        34895,
+        74143
+      ],
+      "events": [
+        {
+          "tag": "AAAD6w==",
+          "at_grant": 3.0,
+          "kind": "attribute",
+          "value": 34895,
+          "order": "RECEIVE"
+        },
+        {
+          "tag": "AAAH0w==",
+          "at_grant": 3.0,
+          "kind": "interaction",
+          "value": 34902,
+          "order": "RECEIVE"
+        }
+      ]
+    },
+    {
+      "t": 4,
+      "grants": [
+        4.0,
+        4.0
+      ],
+      "state": [
+        593385,
+        260917
+      ],
+      "events": [
+        {
+          "tag": "AAAD7A==",
+          "at_grant": 4.0,
+          "kind": "attribute",
+          "value": 593385,
+          "order": "RECEIVE"
+        },
+        {
+          "tag": "AAAH1A==",
+          "at_grant": 4.0,
+          "kind": "interaction",
+          "value": 593392,
+          "order": "RECEIVE"
+        }
+      ]
+    },
+    {
+      "t": 5,
+      "grants": [
+        5.0,
+        5.0
+      ],
+      "state": [
+        87755,
+        436434
+      ],
+      "events": [
+        {
+          "tag": "AAAD7Q==",
+          "at_grant": 5.0,
+          "kind": "attribute",
+          "value": 87755,
+          "order": "RECEIVE"
+        },
+        {
+          "tag": "AAAH1Q==",
+          "at_grant": 5.0,
+          "kind": "interaction",
+          "value": 87762,
+          "order": "RECEIVE"
+        }
+      ]
+    }
+  ],
+  "recovery": {
+    "saved_state": [
+      2047,
+      4346
+    ],
+    "discarded_step": {
+      "t": 4,
+      "grants": [
+        4.0,
+        4.0
+      ],
+      "state": [
+        44299,
+        92951
+      ],
+      "events": [
+        {
+          "tag": "AAAEQg==",
+          "order": "RECEIVE",
+          "value": 44299,
+          "kind": "attribute",
+          "at_grant": 4.0
+        },
+        {
+          "tag": "AAAIKg==",
+          "order": "RECEIVE",
+          "value": 44306,
+          "kind": "interaction",
+          "at_grant": 4.0
+        }
+      ]
+    },
+    "old_pid": 73092,
+    "join": {
+      "name": "B",
+      "pid": 83272
+    },
+    "restored": [
+      {
+        "state": 2047,
+        "time": 2.0,
+        "lookahead": 0.5
+      },
+      {
+        "state": 4346,
+        "time": 2.0,
+        "lookahead": 0.5
+      }
+    ]
+  },
+  "server_args": [
+    "--listen=127.0.0.1:60800",
+    "--admin-listen=",
+    "--metrics-listen=127.0.0.1:0",
+    "--log-level=error",
+    "--auto-resign-grace=1s",
+    "--save-dir=<ARM>/server-save"
+  ],
+  "last_command": [
+    "publisher",
+    "CLOSE"
+  ],
+  "last_ok": [
+    "publisher",
+    "CLOSE"
+  ],
+  "terminal_grants": [
+    6.0,
+    6.0
+  ],
+  "timed_probe": {
+    "request": 8,
+    "events": [
+      {
+        "prior_grant": 6.0,
+        "timestamp": 7.0,
+        "tag": "AAAP5w==",
+        "value": 71
+      },
+      {
+        "prior_grant": 6.0,
+        "timestamp": 7.0,
+        "tag": "AAAP6A==",
+        "value": 72
+      }
+    ],
+    "publisher_grant": 8.0,
+    "subscriber_grants": [
+      8.0
+    ],
+    "states": [
+      87755,
+      436577
+    ]
+  },
+  "status": "pass"
+}

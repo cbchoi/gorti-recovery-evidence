@@ -1,0 +1,17 @@
+@READY
+
+-------------------------------------------------------------------
+GMS: address=CBCHOI-Z2-33756, cluster=RecoveryStudy, physical address=127.0.0.1:63988
+-------------------------------------------------------------------
+@OK {"pid":64816,"name":"B"}
+@OK true
+@OK true
+@OK true
+@OK true
+@OK 1.0
+@OK true
+@OK {"events":[{"at_grant":1.0,"kind":"attribute","value":119,"order":"RECEIVE","tag":"AAAD6Q\u003d\u003d"},{"at_grant":1.0,"kind":"interaction","value":126,"order":"RECEIVE","tag":"AAAH0Q\u003d\u003d"}],"state":245}
+@OK true
+@OK 2.0
+@OK true
+@OK {"events":[{"at_grant":2.0,"kind":"attribute","value":2047,"order":"RECEIVE","tag":"AAAD6g\u003d\u003d"},{"at_grant":2.0,"kind":"interaction","value":2054,"order":"RECEIVE","tag":"AAAH0g\u003d\u003d"}],"state":4346}
